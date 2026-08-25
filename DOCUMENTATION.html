@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnCraft AI — System Documentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4;
+      margin: 18mm 16mm 18mm 16mm;
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.65;
+      font-size: 13.5px;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    /* Header Cover Banner */
+    .doc-header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #312e81 100%);
+      color: #ffffff;
+      padding: 32px;
+      border-radius: 16px;
+      margin-bottom: 28px;
+      border: 1px solid #3730a3;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+    }
+
+    .badge-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      border-radius: 6px;
+      background: rgba(99, 102, 241, 0.25);
+      border: 1px solid rgba(129, 140, 248, 0.4);
+      color: #c7d2fe;
+    }
+
+    .badge-accent {
+      background: rgba(6, 182, 212, 0.25);
+      border-color: rgba(34, 211, 238, 0.4);
+      color: #a5f3fc;
+    }
+
+    .doc-title {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+      background: linear-gradient(to right, #ffffff, #e0e7ff, #a5f3fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .doc-subtitle {
+      font-size: 14px;
+      color: #cbd5e1;
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 11.5px;
+    }
+
+    .meta-item strong {
+      display: block;
+      color: #94a3b8;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .meta-item span {
+      color: #f1f5f9;
+      font-weight: 600;
+    }
+
+    /* Headings */
+    h1 {
+      font-size: 19px;
+      font-weight: 800;
+      color: #0f172a;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 6px;
+      margin-top: 28px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2 {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: #1e293b;
+      margin-top: 20px;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #334155;
+      margin-top: 14px;
+      margin-bottom: 6px;
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: #334155;
+    }
+
+    /* Lists */
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 14px;
+      color: #334155;
+    }
+
+    li {
+      margin-bottom: 5px;
+    }
+
+    /* Callout Boxes */
+    .callout {
+      background: #f8fafc;
+      border-left: 4px solid #6366f1;
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      margin: 14px 0;
+      font-size: 12.5px;
+    }
+
+    .callout strong {
+      color: #1e1b4b;
+    }
+
+    .callout-success {
+      border-left-color: #10b981;
+      background: #f0fdf4;
+    }
+
+    .callout-warning {
+      border-left-color: #f59e0b;
+      background: #fffbeb;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 12px;
+      background: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+
+    th, td {
+      padding: 9px 12px;
+      text-align: left;
+      border: 1px solid #e2e8f0;
+    }
+
+    th {
+      background: #f1f5f9;
+      font-weight: 700;
+      color: #0f172a;
+      text-transform: uppercase;
+      font-size: 10.5px;
+      letter-spacing: 0.5px;
+    }
+
+    tr:nth-child(even) {
+      background: #f8fafc;
+    }
+
+    /* Code Blocks */
+    code {
+      font-family: 'JetBrains Mono', Consolas, Monaco, monospace;
+      font-size: 11.5px;
+      background: #f1f5f9;
+      color: #0f172a;
+      padding: 2px 5px;
+      border-radius: 4px;
+      border: 1px solid #e2e8f0;
+    }
+
+    pre {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 14px 16px;
+      border-radius: 10px;
+      font-family: 'JetBrains Mono', Consolas, Monaco, monospace;
+      font-size: 11px;
+      line-height: 1.5;
+      overflow-x: auto;
+      margin: 12px 0;
+      border: 1px solid #1e293b;
+    }
+
+    pre code {
+      background: transparent;
+      color: inherit;
+      padding: 0;
+      border: none;
+    }
+
+    /* Feature Grid Cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 14px 0;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 14px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+
+    .card-title {
+      font-weight: 700;
+      font-size: 13px;
+      color: #0f172a;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .card-body {
+      font-size: 12px;
+      color: #64748b;
+      line-height: 1.5;
+    }
+
+    /* Flow Diagrams */
+    .diagram-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 16px;
+      margin: 14px 0;
+      font-size: 12px;
+    }
+
+    .flow-step {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .flow-num {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #6366f1;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      font-weight: bold;
+      flex-shrink: 0;
+    }
+
+    .page-break {
+      page-break-before: always;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cover Header -->
+  <div class="doc-header">
+    <div class="badge-row">
+      <span class="badge">HCL AI Hackathon 2026</span>
+      <span class="badge badge-accent">Production Specification</span>
+      <span class="badge">v1.0.0</span>
+    </div>
+    <div class="doc-title">LearnCraft AI — System & Technical Documentation</div>
+    <div class="doc-subtitle">AI-Powered Personalized Learning Path & Milestone-Driven Career Accelerator with Explainable AI & Contextual Tutor Lab</div>
+    <div class="meta-grid">
+      <div class="meta-item">
+        <strong>Architecture</strong>
+        <span>Full-Stack Node.js & React</span>
+      </div>
+      <div class="meta-item">
+        <strong>AI Models</strong>
+        <span>Gemini 2.5 Flash + Local Fallback</span>
+      </div>
+      <div class="meta-item">
+        <strong>Frontend</strong>
+        <span>React 18 + Vite + Tailwind CSS</span>
+      </div>
+      <div class="meta-item">
+        <strong>Repository</strong>
+        <span>learn_craft_ai</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1. Executive Summary -->
+  <h1>🌟 1. Executive Summary & Core Value</h1>
+  <p>Online learning catalogs offer thousands of disjointed courses, yet learners struggle to find the right sequence of resources suited to their individual background, available time, and career aspirations. <strong>LearnCraft AI</strong> bridges this gap by transforming conversational goal discovery into structured 4-phase milestone roadmaps backed by Explainable AI (XAI) and real-time contextual mentoring.</p>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">💬 Conversational Goal Intake</div>
+      <div class="card-body">Natural language dialogue that extracts target roles, baseline proficiency, weekly commitments, and learning preferences (Hands-on, Video, Deep Theory, Bootcamp).</div>
+    </div>
+    <div class="card">
+      <div class="card-title">🗺️ Milestone Roadmaps</div>
+      <div class="card-body">4 structured sequential phases featuring prerequisite chains, curated resources, estimated hours, and practical portfolio project deliverables.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">💡 Explainable AI (XAI)</div>
+      <div class="card-body">Pedagogical explanations providing clear rationale on why each topic was recommended, target skill gaps closed, and industry demand.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">🤖 24/7 Contextual AI Tutor</div>
+      <div class="card-body">Module-anchored mentor with one-click production code generation, mock interview drills, ELI5 analogies, and coding challenges.</div>
+    </div>
+  </div>
+
+  <!-- 2. System Architecture -->
+  <h1>🏗️ 2. High-Level Architecture & Tech Stack</h1>
+  <p>LearnCraft AI is engineered as a resilient, decoupled full-stack application with a dual AI execution pipeline.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Layer</th>
+        <th>Technologies</th>
+        <th>Key Responsibilities</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Frontend Client</strong></td>
+        <td>React 18, Vite, Tailwind CSS v3, Lucide Icons, Recharts, Canvas-Confetti</td>
+        <td>Single-page application, interactive roadmap visualizer, real-time AI tutor chat, radar analytics, and certificate generator.</td>
+      </tr>
+      <tr>
+        <td><strong>API Gateway</strong></td>
+        <td>Node.js, Express, CORS, Dotenv</td>
+        <td>RESTful endpoints, route modularization, request validation, error boundaries, and rate management.</td>
+      </tr>
+      <tr>
+        <td><strong>Primary AI Engine</strong></td>
+        <td>Google Gemini 2.5 Flash API (<code>@google/generative-ai</code>)</td>
+        <td>Generative learner profiling, dynamic path generation, explainability rationale, contextual tutoring, and quizzes.</td>
+      </tr>
+      <tr>
+        <td><strong>Resilient Local AI</strong></td>
+        <td>Smart Rule & Heuristic Engine (Offline Fallback)</td>
+        <td>Zero-downtime offline fallback providing deterministic roadmaps and answers if the API key is absent or rate-limited.</td>
+      </tr>
+      <tr>
+        <td><strong>Persistence Layer</strong></td>
+        <td>JSON Datastore (<code>backend/data/db.json</code>)</td>
+        <td>File-backed atomic storage for user profiles, XP progress, completed modules, generated roadmaps, and certificates.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="page-break"></div>
+
+  <!-- 3. Dual AI Engine -->
+  <h1>⚡ 3. Dual AI Engine & Resilience Pipeline</h1>
+  <p>To guarantee a 100% reliable user experience under hackathon, demo, and production environments, the backend implements an autonomous fallback mechanism:</p>
+
+  <div class="diagram-box">
+    <div class="flow-step">
+      <div class="flow-num">1</div>
+      <div><strong>In-Memory Cache Check:</strong> Evaluates if identical queries were requested within a 15-minute TTL window (instant &lt;5ms response).</div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-num">2</div>
+      <div><strong>Gemini 2.5 Flash Execution:</strong> Dispatches prompt to Google Gemini API with a strict 7.5-second timeout race promise.</div>
+    </div>
+    <div class="flow-step">
+      <div class="flow-num">3</div>
+      <div><strong>Automatic Local Fallback:</strong> If Gemini is unconfigured, rate-limited, or exceeds the timeout, the Smart Local Heuristic Engine constructs a high-quality roadmap or answer seamlessly.</div>
+    </div>
+  </div>
+
+  <!-- 4. Core Features Deep Dive -->
+  <h1>🧩 4. Feature Specifications & User Workflows</h1>
+
+  <h2>4.1 4-Phase Milestone Learning Roadmap</h2>
+  <ul>
+    <li><strong>Phase 1: Foundations & Architecture:</strong> Core primitives, typing systems, CLI workflows, and fundamental mental models.</li>
+    <li><strong>Phase 2: Deep Dive & Core Implementation:</strong> Scalable patterns, API contracts, caching middleware, and database optimization.</li>
+    <li><strong>Phase 3: AI Augmentation & Cloud Scale:</strong> LLM SDK orchestration, vector databases, RAG semantic search, and AI agent tools.</li>
+    <li><strong>Phase 4: Capstone & Industry Mastery:</strong> Full-scale containerized platform, CI/CD automated pipelines, and cloud observability.</li>
+  </ul>
+
+  <h2>4.2 Contextual 24/7 AI Tutor Modes</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Mode</th>
+        <th>Prompt Purpose</th>
+        <th>Output Characteristics</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Production Code Example</strong></td>
+        <td>Generates robust code</td>
+        <td>TypeScript/JavaScript classes with strict interfaces, error boundaries, abort timeouts, and comments.</td>
+      </tr>
+      <tr>
+        <td><strong>Mock Technical Interview</strong></td>
+        <td>Simulates technical interviews</td>
+        <td>Architecture & resilience questions with sample evaluation rubrics and pro tips.</td>
+      </tr>
+      <tr>
+        <td><strong>ELI5 Analogy</strong></td>
+        <td>Simplifies complex abstractions</td>
+        <td>Everyday analogies (e.g. Airport air traffic control, restaurant kitchen) to build intuition.</td>
+      </tr>
+      <tr>
+        <td><strong>Hands-on Challenge</strong></td>
+        <td>Reinforces learning</td>
+        <td>Micro-coding project with test cases, concurrency limits, and retry specifications.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- 5. REST API Reference -->
+  <h1>📡 5. Complete REST API Specification</h1>
+  <p>The backend exposes a structured REST API on port <code>5000</code>:</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Method</th>
+        <th>Endpoint</th>
+        <th>Payload Summary</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>GET</code></td>
+        <td><code>/api/health</code></td>
+        <td>—</td>
+        <td>Returns backend status and active AI engine.</td>
+      </tr>
+      <tr>
+        <td><code>POST</code></td>
+        <td><code>/api/intake/chat</code></td>
+        <td><code>{ message, chatHistory, currentProfile }</code></td>
+        <td>Extracts target role, proficiency, weekly hours, and style.</td>
+      </tr>
+      <tr>
+        <td><code>GET</code></td>
+        <td><code>/api/paths</code></td>
+        <td>—</td>
+        <td>Fetches all saved personalized learning paths.</td>
+      </tr>
+      <tr>
+        <td><code>POST</code></td>
+        <td><code>/api/paths/generate</code></td>
+        <td><code>{ targetRole, currentLevel, weeklyHours, ... }</code></td>
+        <td>Generates a complete 4-phase milestone roadmap.</td>
+      </tr>
+      <tr>
+        <td><code>POST</code></td>
+        <td><code>/api/paths/adapt</code></td>
+        <td><code>{ pathId, feedback }</code></td>
+        <td>Adapts existing roadmap based on learner feedback.</td>
+      </tr>
+      <tr>
+        <td><code>GET</code></td>
+        <td><code>/api/paths/:id/nodes/:nodeId/why</code></td>
+        <td>—</td>
+        <td>Returns Explainable AI rationale for a specific module.</td>
+      </tr>
+      <tr>
+        <td><code>PATCH</code></td>
+        <td><code>/api/paths/:id/nodes/:nodeId</code></td>
+        <td><code>{ status }</code></td>
+        <td>Updates module status and increments user XP.</td>
+      </tr>
+      <tr>
+        <td><code>POST</code></td>
+        <td><code>/api/tutor/chat</code></td>
+        <td><code>{ question, contextNode, chatHistory }</code></td>
+        <td>Queries the AI mentor with module context.</td>
+      </tr>
+      <tr>
+        <td><code>GET</code></td>
+        <td><code>/api/quizzes/:nodeId</code></td>
+        <td>—</td>
+        <td>Fetches dynamic knowledge check quiz.</td>
+      </tr>
+      <tr>
+        <td><code>POST</code></td>
+        <td><code>/api/quizzes/evaluate</code></td>
+        <td><code>{ quizId, answers }</code></td>
+        <td>Evaluates quiz answers, provides explanations & awards XP.</td>
+      </tr>
+      <tr>
+        <td><code>GET</code></td>
+        <td><code>/api/user/profile</code></td>
+        <td>—</td>
+        <td>Fetches user stats, skill radar levels, and streak.</td>
+      </tr>
+      <tr>
+        <td><code>POST</code></td>
+        <td><code>/api/user/certificate</code></td>
+        <td><code>{ pathId }</code></td>
+        <td>Issues verified digital certificate with verification hash.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="page-break"></div>
+
+  <!-- 6. Data Schema -->
+  <h1>💾 6. Data Models & Schemas</h1>
+
+  <h3>Roadmap Node Object (TypeScript Interface)</h3>
+  <pre><code>interface RoadmapNode {
+  id: string;                    // e.g. "node-path-1724589000-1"
+  phase: string;                 // "Phase 1: Foundations & Architecture"
+  milestoneTitle: string;        // "Milestone 1: Core System Foundations"
+  title: string;                 // "Modern JavaScript & TypeScript Basics"
+  description: string;           // Module syllabus and objectives
+  whyRecommended: string;        // Explainable AI pedagogical rationale
+  status: 'locked' | 'in-progress' | 'completed';
+  estimatedHours: number;        // e.g. 12
+  xpReward: number;              // e.g. 150
+  prerequisites: string[];       // Prerequisite node IDs
+  keyConcepts: string[];         // ["Closures", "Generics", "Event Loop"]
+  resources: Array&lt;{
+    title: string;
+    url: string;
+    type: string;
+    provider?: string;
+    duration?: string;
+  }&gt;;
+  project: {
+    title: string;
+    description: string;
+    deliverables: string[];
+  };
+  quizId: string;
+}</code></pre>
+
+  <!-- 7. Setup & Running -->
+  <h1>🛠️ 7. Installation & Quickstart Guide</h1>
+
+  <div class="callout callout-success">
+    <strong>Quick Launch Command:</strong> Run <code>npm run dev</code> from the root folder to concurrently launch both the backend (Port 5000) and frontend (Port 3000).
+  </div>
+
+  <h3>Step-by-Step Installation:</h3>
+  <pre><code># 1. Install root dependencies
+npm install
+
+# 2. Install backend dependencies
+cd backend && npm install
+
+# 3. Install frontend dependencies
+cd ../frontend && npm install
+
+# 4. Start the Full-Stack Dev Environment
+cd ..
+npm run dev</code></pre>
+
+  <h3>Endpoints & Access URLs:</h3>
+  <ul>
+    <li><strong>Frontend Web App:</strong> <a href="http://localhost:3000">http://localhost:3000</a></li>
+    <li><strong>Backend REST API:</strong> <a href="http://localhost:5000">http://localhost:5000</a></li>
+    <li><strong>Health Status Check:</strong> <a href="http://localhost:5000/api/health">http://localhost:5000/api/health</a></li>
+  </ul>
+
+  <!-- 8. Verification & Team -->
+  <h1>📄 8. License & Acknowledgments</h1>
+  <p>Developed for the <strong>HCL AI Hackathon 2026</strong> by team <strong>LearnCraft AI</strong>. Licensed under the open-source <a href="LICENSE">MIT License</a>.</p>
+
+</body>
+</html>

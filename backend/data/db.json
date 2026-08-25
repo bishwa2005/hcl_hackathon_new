@@ -1,0 +1,2369 @@
+{
+  "user": {
+    "name": "Alex Morgan",
+    "title": "Aspiring Data Science & Analytics",
+    "xp": 10750,
+    "level": 36,
+    "streakDays": 6,
+    "lastActiveDate": "2026-08-14",
+    "dailyGoalMinutes": 30,
+    "dailyMinutesSpent": 22,
+    "skillsRadar": [
+      {
+        "skill": "Frontend",
+        "level": 75,
+        "target": 90
+      },
+      {
+        "skill": "Backend",
+        "level": 60,
+        "target": 85
+      },
+      {
+        "skill": "AI / Prompting",
+        "level": 50,
+        "target": 80
+      },
+      {
+        "skill": "Databases",
+        "level": 65,
+        "target": 85
+      },
+      {
+        "skill": "DevOps",
+        "level": 40,
+        "target": 70
+      },
+      {
+        "skill": "Security",
+        "level": 45,
+        "target": 75
+      }
+    ],
+    "certificates": [
+      {
+        "id": "CERT-G6OQ-3922",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-25",
+        "score": "98%",
+        "verificationHash": "0x33pexc7onkre"
+      },
+      {
+        "id": "CERT-KXOH-3948",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-25",
+        "score": "98%",
+        "verificationHash": "0xczqx1htat6ra"
+      },
+      {
+        "id": "CERT-DN8G-8931",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-25",
+        "score": "98%",
+        "verificationHash": "0x3czxzgspgcdn"
+      },
+      {
+        "id": "CERT-M5E4-8961",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-25",
+        "score": "98%",
+        "verificationHash": "0xue87lfltvmwv"
+      },
+      {
+        "id": "CERT-AO5X-3981",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-25",
+        "score": "98%",
+        "verificationHash": "0x5y91thlxe3dm"
+      },
+      {
+        "id": "CERT-GI1M-5243",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-25",
+        "score": "98%",
+        "verificationHash": "0xdg065bphe0xb"
+      },
+      {
+        "id": "CERT-2P6G-1204",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-25",
+        "score": "98%",
+        "verificationHash": "0xoulakvcqv6et"
+      },
+      {
+        "id": "CERT-E4I7-8996",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-25",
+        "score": "98%",
+        "verificationHash": "0xicmn9iuqufeo"
+      },
+      {
+        "id": "CERT-MAIV-8350",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-25",
+        "score": "98%",
+        "verificationHash": "0x1z52u8w1jgkf"
+      },
+      {
+        "id": "CERT-OFPW-4796",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-25",
+        "score": "98%",
+        "verificationHash": "0xoajpmueexsx6"
+      },
+      {
+        "id": "CERT-VL6B-1508",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-25",
+        "score": "98%",
+        "verificationHash": "0xrad7l6zmc0qa"
+      },
+      {
+        "id": "CERT-JX63-9401",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-25",
+        "score": "98%",
+        "verificationHash": "0xt8rezicdkiwg"
+      },
+      {
+        "id": "CERT-CQTX-3515",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-25",
+        "score": "98%",
+        "verificationHash": "0xolmsp1q9wndq"
+      },
+      {
+        "id": "CERT-BP3D-6960",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-25",
+        "score": "98%",
+        "verificationHash": "0xnx5f8bxnao0i"
+      },
+      {
+        "id": "CERT-H8CA-4234",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-25",
+        "score": "98%",
+        "verificationHash": "0xuw56g78vzvfb"
+      },
+      {
+        "id": "CERT-UAJY-2322",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-25",
+        "score": "98%",
+        "verificationHash": "0x4fck3yzitbe0"
+      },
+      {
+        "id": "CERT-W2E9-9626",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-25",
+        "score": "98%",
+        "verificationHash": "0xm9h28yoss0lm"
+      },
+      {
+        "id": "CERT-A8HV-9412",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-15",
+        "score": "98%",
+        "verificationHash": "0x8vv0vbxwhrc6"
+      },
+      {
+        "id": "CERT-F30M-2743",
+        "title": "AI-Customized Path: AI & ML Specialist",
+        "issuedDate": "2026-08-15",
+        "score": "98%",
+        "verificationHash": "0xe1m2ba053tzh"
+      },
+      {
+        "id": "CERT-WDEV-8841",
+        "title": "Modern Full-Stack Engineering Fundamentals",
+        "issuedDate": "2026-08-10",
+        "score": "98%",
+        "verificationHash": "0x89f...3a9c"
+      }
+    ]
+  },
+  "paths": [
+    {
+      "id": "path-1787669377110",
+      "title": "AI-Customized Path: Data Science & Analytics",
+      "category": "Modern Web Apps & LLM APIs",
+      "description": "Targeted personalized career roadmap built specifically for Beginner proficiency aiming to excel as a Data Science & Analytics. Optimized for Fast-track Bootcamp.",
+      "targetLevel": "Beginner to Expert",
+      "estimatedHours": 48,
+      "progressPercentage": 0,
+      "learningStyle": "Fast-track Bootcamp",
+      "createdAt": "2026-08-25",
+      "nodes": [
+        {
+          "id": "node-path-1787669377110-1",
+          "phase": "Phase 1: Foundations & Architecture",
+          "milestoneTitle": "Milestone 1: Core System Foundations",
+          "title": "Data Science & Analytics: Mental Models, Toolchains & Fundamentals",
+          "description": "Establish core architectural principles, typing models, and environment workflows for Data Science & Analytics.",
+          "whyRecommended": "As a Beginner learner, solidifying fundamental patterns and tooling is prerequisite to building production-grade Data Science & Analytics systems without accumulating technical debt.",
+          "status": "in-progress",
+          "estimatedHours": 12,
+          "xpReward": 150,
+          "prerequisites": [
+            "Basic Programming Logic",
+            "CLI Navigation"
+          ],
+          "keyConcepts": [
+            "Data Science & Analytics Design Principles",
+            "Modular Architecture & Clean Code",
+            "Environment Setup & Modern Tooling",
+            "Data Structures & Asynchronous Event Loop"
+          ],
+          "resources": [
+            {
+              "title": "Official Data Science & Analytics Interactive Handbook",
+              "url": "https://developer.mozilla.org",
+              "type": "Documentation",
+              "provider": "MDN / Official Docs",
+              "duration": "5 hours"
+            },
+            {
+              "title": "Core Architecture Deep Dive",
+              "url": "https://github.com",
+              "type": "Interactive Repo",
+              "provider": "Open Source Blueprint",
+              "duration": "4 hours"
+            }
+          ],
+          "project": {
+            "title": "Data Science & Analytics Foundation Engine CLI",
+            "description": "Build an extensible CLI tool implementing core modular design patterns and automated testing.",
+            "deliverables": [
+              "Modular codebase with >80% test coverage",
+              "Clean README with architecture diagram"
+            ]
+          },
+          "quizId": "quiz-path-1787669377110-1"
+        },
+        {
+          "id": "node-path-1787669377110-2",
+          "phase": "Phase 2: Deep Dive & Core Implementation",
+          "milestoneTitle": "Milestone 2: Production-Grade Implementation",
+          "title": "Modern Web Apps & LLM APIs: Advanced Patterns & API Integration",
+          "description": "Implement scalable patterns, resilient error boundaries, caching layers, and high-throughput communication.",
+          "whyRecommended": "Bridges the skill gap between toy applications and enterprise systems by implementing robust API contracts and resilience strategies tailored to Modern Web Apps & LLM APIs.",
+          "status": "locked",
+          "estimatedHours": 14,
+          "xpReward": 200,
+          "prerequisites": [
+            "node-path-1787669377110-1"
+          ],
+          "keyConcepts": [
+            "REST & GraphQL Micro-APIs",
+            "Resilient Error Handling & Retry Policies",
+            "Distributed In-Memory Caching (Redis)",
+            "Database Indexing & Query Optimization"
+          ],
+          "resources": [
+            {
+              "title": "Enterprise Web Systems & API Patterns",
+              "url": "https://dev.to",
+              "type": "Course",
+              "provider": "freeCodeCamp / Dev Hub",
+              "duration": "8 hours"
+            },
+            {
+              "title": "High Performance Caching Masterclass",
+              "url": "https://redis.io",
+              "type": "Lab",
+              "provider": "Redis University",
+              "duration": "3 hours"
+            }
+          ],
+          "project": {
+            "title": "High-Throughput Microservice API Gateway",
+            "description": "Develop a microservice with rate limiting, caching middleware, and JWT/OAuth security integration.",
+            "deliverables": [
+              "Working API with rate limiting",
+              "Benchmark report demonstrating <20ms p99 latency"
+            ]
+          },
+          "quizId": "quiz-path-1787669377110-2"
+        },
+        {
+          "id": "node-path-1787669377110-3",
+          "phase": "Phase 3: AI Augmentation & Cloud Scale",
+          "milestoneTitle": "Milestone 3: Intelligent System Augmentation",
+          "title": "AI-Powered Orchestration, RAG & Cloud Pipelines",
+          "description": "Incorporate Large Language Model APIs, vector semantic indexing, embeddings, and intelligent agents into your system.",
+          "whyRecommended": "Modern Data Science & Analytics roles require hands-on proficiency with generative AI integrations, prompt engineering, and vector retrieval pipelines.",
+          "status": "locked",
+          "estimatedHours": 12,
+          "xpReward": 300,
+          "prerequisites": [
+            "node-path-1787669377110-2"
+          ],
+          "keyConcepts": [
+            "Google Gemini & OpenAI SDK Orchestration",
+            "Vector Embeddings & Semantic Search",
+            "RAG (Retrieval-Augmented Generation)",
+            "Autonomous Agent Tool Calling"
+          ],
+          "resources": [
+            {
+              "title": "Google Gemini AI Developer Course",
+              "url": "https://ai.google.dev",
+              "type": "Docs & Tutorials",
+              "provider": "Google AI",
+              "duration": "6 hours"
+            },
+            {
+              "title": "Vector Databases & Semantic Retrieval in Action",
+              "url": "https://pinecone.io",
+              "type": "Interactive Workshop",
+              "provider": "DeepLearning.AI",
+              "duration": "4 hours"
+            }
+          ],
+          "project": {
+            "title": "AI Knowledge Agent with Semantic Search",
+            "description": "Build an autonomous AI agent capable of ingesting PDF/Markdown documents, indexing them in a vector store, and answering queries with citations.",
+            "deliverables": [
+              "Vector retrieval pipeline with citation matching",
+              "Live interactive chat interface"
+            ]
+          },
+          "quizId": "quiz-path-1787669377110-3"
+        },
+        {
+          "id": "node-path-1787669377110-4",
+          "phase": "Phase 4: Capstone & Industry Mastery",
+          "milestoneTitle": "Milestone 4: Portfolio Capstone & Deployment",
+          "title": "Data Science & Analytics Production Showcase & Capstone",
+          "description": "Architect, containerize, stress-test, and deploy a complete production-grade system to cloud infrastructure.",
+          "whyRecommended": "Demonstrates end-to-end mastery across all milestones, providing concrete portfolio evidence for hiring managers and technical leads.",
+          "status": "locked",
+          "estimatedHours": 10,
+          "xpReward": 400,
+          "prerequisites": [
+            "node-path-1787669377110-3"
+          ],
+          "keyConcepts": [
+            "Docker & Container Orchestration",
+            "CI/CD Automated Deployment Pipelines",
+            "Observability (Prometheus / OpenTelemetry)",
+            "Portfolio Packaging & Architecture Presentation"
+          ],
+          "resources": [
+            {
+              "title": "Production Cloud Deployment Blueprint",
+              "url": "https://aws.amazon.com",
+              "type": "Guide",
+              "provider": "AWS Architecture Center",
+              "duration": "5 hours"
+            }
+          ],
+          "project": {
+            "title": "Full-Scale Production Capstone: Data Science & Analytics Platform",
+            "description": "Deploy an end-to-end cloud platform featuring AI acceleration, automated CI/CD testing, and full observability monitoring.",
+            "deliverables": [
+              "Live deployed URL with SSL",
+              "Comprehensive architecture documentation and demo video"
+            ]
+          },
+          "quizId": "quiz-path-1787669377110-4"
+        }
+      ]
+    },
+    {
+      "id": "path-1787666604907",
+      "title": "AI-Customized Path: Data Science & Analytics",
+      "category": "Modern Web Apps & LLM APIs",
+      "description": "Targeted personalized career roadmap built specifically for Beginner proficiency aiming to excel as a Data Science & Analytics. Optimized for Hands-on Projects.",
+      "targetLevel": "Beginner to Expert",
+      "estimatedHours": 54,
+      "progressPercentage": 0,
+      "learningStyle": "Hands-on Projects",
+      "createdAt": "2026-08-25",
+      "nodes": [
+        {
+          "id": "node-path-1787666604907-1",
+          "phase": "Phase 1: Foundations & Architecture",
+          "milestoneTitle": "Milestone 1: Core System Foundations",
+          "title": "Data Science & Analytics: Mental Models, Toolchains & Fundamentals",
+          "description": "Establish core architectural principles, typing models, and environment workflows for Data Science & Analytics.",
+          "whyRecommended": "As a Beginner learner, solidifying fundamental patterns and tooling is prerequisite to building production-grade Data Science & Analytics systems without accumulating technical debt.",
+          "status": "in-progress",
+          "estimatedHours": 14,
+          "xpReward": 150,
+          "prerequisites": [
+            "Basic Programming Logic",
+            "CLI Navigation"
+          ],
+          "keyConcepts": [
+            "Data Science & Analytics Design Principles",
+            "Modular Architecture & Clean Code",
+            "Environment Setup & Modern Tooling",
+            "Data Structures & Asynchronous Event Loop"
+          ],
+          "resources": [
+            {
+              "title": "Official Data Science & Analytics Interactive Handbook",
+              "url": "https://developer.mozilla.org",
+              "type": "Documentation",
+              "provider": "MDN / Official Docs",
+              "duration": "5 hours"
+            },
+            {
+              "title": "Core Architecture Deep Dive",
+              "url": "https://github.com",
+              "type": "Interactive Repo",
+              "provider": "Open Source Blueprint",
+              "duration": "4 hours"
+            }
+          ],
+          "project": {
+            "title": "Data Science & Analytics Foundation Engine CLI",
+            "description": "Build an extensible CLI tool implementing core modular design patterns and automated testing.",
+            "deliverables": [
+              "Modular codebase with >80% test coverage",
+              "Clean README with architecture diagram"
+            ]
+          },
+          "quizId": "quiz-path-1787666604907-1"
+        },
+        {
+          "id": "node-path-1787666604907-2",
+          "phase": "Phase 2: Deep Dive & Core Implementation",
+          "milestoneTitle": "Milestone 2: Production-Grade Implementation",
+          "title": "Modern Web Apps & LLM APIs: Advanced Patterns & API Integration",
+          "description": "Implement scalable patterns, resilient error boundaries, caching layers, and high-throughput communication.",
+          "whyRecommended": "Bridges the skill gap between toy applications and enterprise systems by implementing robust API contracts and resilience strategies tailored to Modern Web Apps & LLM APIs.",
+          "status": "locked",
+          "estimatedHours": 16,
+          "xpReward": 200,
+          "prerequisites": [
+            "node-path-1787666604907-1"
+          ],
+          "keyConcepts": [
+            "REST & GraphQL Micro-APIs",
+            "Resilient Error Handling & Retry Policies",
+            "Distributed In-Memory Caching (Redis)",
+            "Database Indexing & Query Optimization"
+          ],
+          "resources": [
+            {
+              "title": "Enterprise Web Systems & API Patterns",
+              "url": "https://dev.to",
+              "type": "Course",
+              "provider": "freeCodeCamp / Dev Hub",
+              "duration": "8 hours"
+            },
+            {
+              "title": "High Performance Caching Masterclass",
+              "url": "https://redis.io",
+              "type": "Lab",
+              "provider": "Redis University",
+              "duration": "3 hours"
+            }
+          ],
+          "project": {
+            "title": "High-Throughput Microservice API Gateway",
+            "description": "Develop a microservice with rate limiting, caching middleware, and JWT/OAuth security integration.",
+            "deliverables": [
+              "Working API with rate limiting",
+              "Benchmark report demonstrating <20ms p99 latency"
+            ]
+          },
+          "quizId": "quiz-path-1787666604907-2"
+        },
+        {
+          "id": "node-path-1787666604907-3",
+          "phase": "Phase 3: AI Augmentation & Cloud Scale",
+          "milestoneTitle": "Milestone 3: Intelligent System Augmentation",
+          "title": "AI-Powered Orchestration, RAG & Cloud Pipelines",
+          "description": "Incorporate Large Language Model APIs, vector semantic indexing, embeddings, and intelligent agents into your system.",
+          "whyRecommended": "Modern Data Science & Analytics roles require hands-on proficiency with generative AI integrations, prompt engineering, and vector retrieval pipelines.",
+          "status": "locked",
+          "estimatedHours": 14,
+          "xpReward": 300,
+          "prerequisites": [
+            "node-path-1787666604907-2"
+          ],
+          "keyConcepts": [
+            "Google Gemini & OpenAI SDK Orchestration",
+            "Vector Embeddings & Semantic Search",
+            "RAG (Retrieval-Augmented Generation)",
+            "Autonomous Agent Tool Calling"
+          ],
+          "resources": [
+            {
+              "title": "Google Gemini AI Developer Course",
+              "url": "https://ai.google.dev",
+              "type": "Docs & Tutorials",
+              "provider": "Google AI",
+              "duration": "6 hours"
+            },
+            {
+              "title": "Vector Databases & Semantic Retrieval in Action",
+              "url": "https://pinecone.io",
+              "type": "Interactive Workshop",
+              "provider": "DeepLearning.AI",
+              "duration": "4 hours"
+            }
+          ],
+          "project": {
+            "title": "AI Knowledge Agent with Semantic Search",
+            "description": "Build an autonomous AI agent capable of ingesting PDF/Markdown documents, indexing them in a vector store, and answering queries with citations.",
+            "deliverables": [
+              "Vector retrieval pipeline with citation matching",
+              "Live interactive chat interface"
+            ]
+          },
+          "quizId": "quiz-path-1787666604907-3"
+        },
+        {
+          "id": "node-path-1787666604907-4",
+          "phase": "Phase 4: Capstone & Industry Mastery",
+          "milestoneTitle": "Milestone 4: Portfolio Capstone & Deployment",
+          "title": "Data Science & Analytics Production Showcase & Capstone",
+          "description": "Architect, containerize, stress-test, and deploy a complete production-grade system to cloud infrastructure.",
+          "whyRecommended": "Demonstrates end-to-end mastery across all milestones, providing concrete portfolio evidence for hiring managers and technical leads.",
+          "status": "locked",
+          "estimatedHours": 11,
+          "xpReward": 400,
+          "prerequisites": [
+            "node-path-1787666604907-3"
+          ],
+          "keyConcepts": [
+            "Docker & Container Orchestration",
+            "CI/CD Automated Deployment Pipelines",
+            "Observability (Prometheus / OpenTelemetry)",
+            "Portfolio Packaging & Architecture Presentation"
+          ],
+          "resources": [
+            {
+              "title": "Production Cloud Deployment Blueprint",
+              "url": "https://aws.amazon.com",
+              "type": "Guide",
+              "provider": "AWS Architecture Center",
+              "duration": "5 hours"
+            }
+          ],
+          "project": {
+            "title": "Full-Scale Production Capstone: Data Science & Analytics Platform",
+            "description": "Deploy an end-to-end cloud platform featuring AI acceleration, automated CI/CD testing, and full observability monitoring.",
+            "deliverables": [
+              "Live deployed URL with SSL",
+              "Comprehensive architecture documentation and demo video"
+            ]
+          },
+          "quizId": "quiz-path-1787666604907-4"
+        }
+      ]
+    },
+    {
+      "id": "path-1787664172116",
+      "title": "AI-Customized Path: AI & ML Specialist",
+      "category": "Modern Web Apps & LLM APIs",
+      "description": "Targeted personalized career roadmap built specifically for Beginner proficiency aiming to excel as a AI & ML Specialist. Optimized for Visual & Video.",
+      "targetLevel": "Beginner to Expert",
+      "estimatedHours": 48,
+      "progressPercentage": 0,
+      "learningStyle": "Visual & Video",
+      "createdAt": "2026-08-25",
+      "nodes": [
+        {
+          "id": "node-path-1787664172116-1",
+          "phase": "Phase 1: Foundations & Architecture",
+          "milestoneTitle": "Milestone 1: Core System Foundations",
+          "title": "AI & ML Specialist: Mental Models, Toolchains & Fundamentals",
+          "description": "Establish core architectural principles, typing models, and environment workflows for AI & ML Specialist.",
+          "whyRecommended": "As a Beginner learner, solidifying fundamental patterns and tooling is prerequisite to building production-grade AI & ML Specialist systems without accumulating technical debt.",
+          "status": "in-progress",
+          "estimatedHours": 12,
+          "xpReward": 150,
+          "prerequisites": [
+            "Basic Programming Logic",
+            "CLI Navigation"
+          ],
+          "keyConcepts": [
+            "AI & ML Specialist Design Principles",
+            "Modular Architecture & Clean Code",
+            "Environment Setup & Modern Tooling",
+            "Data Structures & Asynchronous Event Loop"
+          ],
+          "resources": [
+            {
+              "title": "Official AI & ML Specialist Interactive Handbook",
+              "url": "https://developer.mozilla.org",
+              "type": "Documentation",
+              "provider": "MDN / Official Docs",
+              "duration": "5 hours"
+            },
+            {
+              "title": "Core Architecture Deep Dive",
+              "url": "https://github.com",
+              "type": "Interactive Repo",
+              "provider": "Open Source Blueprint",
+              "duration": "4 hours"
+            }
+          ],
+          "project": {
+            "title": "AI & ML Specialist Foundation Engine CLI",
+            "description": "Build an extensible CLI tool implementing core modular design patterns and automated testing.",
+            "deliverables": [
+              "Modular codebase with >80% test coverage",
+              "Clean README with architecture diagram"
+            ]
+          },
+          "quizId": "quiz-path-1787664172116-1"
+        },
+        {
+          "id": "node-path-1787664172116-2",
+          "phase": "Phase 2: Deep Dive & Core Implementation",
+          "milestoneTitle": "Milestone 2: Production-Grade Implementation",
+          "title": "Modern Web Apps & LLM APIs: Advanced Patterns & API Integration",
+          "description": "Implement scalable patterns, resilient error boundaries, caching layers, and high-throughput communication.",
+          "whyRecommended": "Bridges the skill gap between toy applications and enterprise systems by implementing robust API contracts and resilience strategies tailored to Modern Web Apps & LLM APIs.",
+          "status": "locked",
+          "estimatedHours": 14,
+          "xpReward": 200,
+          "prerequisites": [
+            "node-path-1787664172116-1"
+          ],
+          "keyConcepts": [
+            "REST & GraphQL Micro-APIs",
+            "Resilient Error Handling & Retry Policies",
+            "Distributed In-Memory Caching (Redis)",
+            "Database Indexing & Query Optimization"
+          ],
+          "resources": [
+            {
+              "title": "Enterprise Web Systems & API Patterns",
+              "url": "https://dev.to",
+              "type": "Course",
+              "provider": "freeCodeCamp / Dev Hub",
+              "duration": "8 hours"
+            },
+            {
+              "title": "High Performance Caching Masterclass",
+              "url": "https://redis.io",
+              "type": "Lab",
+              "provider": "Redis University",
+              "duration": "3 hours"
+            }
+          ],
+          "project": {
+            "title": "High-Throughput Microservice API Gateway",
+            "description": "Develop a microservice with rate limiting, caching middleware, and JWT/OAuth security integration.",
+            "deliverables": [
+              "Working API with rate limiting",
+              "Benchmark report demonstrating <20ms p99 latency"
+            ]
+          },
+          "quizId": "quiz-path-1787664172116-2"
+        },
+        {
+          "id": "node-path-1787664172116-3",
+          "phase": "Phase 3: AI Augmentation & Cloud Scale",
+          "milestoneTitle": "Milestone 3: Intelligent System Augmentation",
+          "title": "AI-Powered Orchestration, RAG & Cloud Pipelines",
+          "description": "Incorporate Large Language Model APIs, vector semantic indexing, embeddings, and intelligent agents into your system.",
+          "whyRecommended": "Modern AI & ML Specialist roles require hands-on proficiency with generative AI integrations, prompt engineering, and vector retrieval pipelines.",
+          "status": "locked",
+          "estimatedHours": 12,
+          "xpReward": 300,
+          "prerequisites": [
+            "node-path-1787664172116-2"
+          ],
+          "keyConcepts": [
+            "Google Gemini & OpenAI SDK Orchestration",
+            "Vector Embeddings & Semantic Search",
+            "RAG (Retrieval-Augmented Generation)",
+            "Autonomous Agent Tool Calling"
+          ],
+          "resources": [
+            {
+              "title": "Google Gemini AI Developer Course",
+              "url": "https://ai.google.dev",
+              "type": "Docs & Tutorials",
+              "provider": "Google AI",
+              "duration": "6 hours"
+            },
+            {
+              "title": "Vector Databases & Semantic Retrieval in Action",
+              "url": "https://pinecone.io",
+              "type": "Interactive Workshop",
+              "provider": "DeepLearning.AI",
+              "duration": "4 hours"
+            }
+          ],
+          "project": {
+            "title": "AI Knowledge Agent with Semantic Search",
+            "description": "Build an autonomous AI agent capable of ingesting PDF/Markdown documents, indexing them in a vector store, and answering queries with citations.",
+            "deliverables": [
+              "Vector retrieval pipeline with citation matching",
+              "Live interactive chat interface"
+            ]
+          },
+          "quizId": "quiz-path-1787664172116-3"
+        },
+        {
+          "id": "node-path-1787664172116-4",
+          "phase": "Phase 4: Capstone & Industry Mastery",
+          "milestoneTitle": "Milestone 4: Portfolio Capstone & Deployment",
+          "title": "AI & ML Specialist Production Showcase & Capstone",
+          "description": "Architect, containerize, stress-test, and deploy a complete production-grade system to cloud infrastructure.",
+          "whyRecommended": "Demonstrates end-to-end mastery across all milestones, providing concrete portfolio evidence for hiring managers and technical leads.",
+          "status": "locked",
+          "estimatedHours": 10,
+          "xpReward": 400,
+          "prerequisites": [
+            "node-path-1787664172116-3"
+          ],
+          "keyConcepts": [
+            "Docker & Container Orchestration",
+            "CI/CD Automated Deployment Pipelines",
+            "Observability (Prometheus / OpenTelemetry)",
+            "Portfolio Packaging & Architecture Presentation"
+          ],
+          "resources": [
+            {
+              "title": "Production Cloud Deployment Blueprint",
+              "url": "https://aws.amazon.com",
+              "type": "Guide",
+              "provider": "AWS Architecture Center",
+              "duration": "5 hours"
+            }
+          ],
+          "project": {
+            "title": "Full-Scale Production Capstone: AI & ML Specialist Platform",
+            "description": "Deploy an end-to-end cloud platform featuring AI acceleration, automated CI/CD testing, and full observability monitoring.",
+            "deliverables": [
+              "Live deployed URL with SSL",
+              "Comprehensive architecture documentation and demo video"
+            ]
+          },
+          "quizId": "quiz-path-1787664172116-4"
+        }
+      ]
+    },
+    {
+      "id": "path-1787150148737",
+      "title": "AI-Customized Path: Full-Stack AI Engineer",
+      "category": "Generative AI & Modern Web",
+      "description": "Targeted personalized career roadmap built specifically for Beginner proficiency aiming to excel as a Full-Stack AI Engineer. Optimized for Hands-on Projects.",
+      "targetLevel": "Beginner to Expert",
+      "estimatedHours": 48,
+      "progressPercentage": 0,
+      "learningStyle": "Hands-on Projects",
+      "createdAt": "2026-08-19",
+      "nodes": [
+        {
+          "id": "node-path-1787150148737-1",
+          "phase": "Phase 1: Foundations & Architecture",
+          "milestoneTitle": "Milestone 1: Core System Foundations",
+          "title": "Full-Stack AI Engineer: Mental Models, Toolchains & Fundamentals",
+          "description": "Establish core architectural principles, typing models, and environment workflows for Full-Stack AI Engineer.",
+          "whyRecommended": "As a Beginner learner, solidifying fundamental patterns and tooling is prerequisite to building production-grade Full-Stack AI Engineer systems without accumulating technical debt.",
+          "status": "in-progress",
+          "estimatedHours": 12,
+          "xpReward": 150,
+          "prerequisites": [
+            "Basic Programming Logic",
+            "CLI Navigation"
+          ],
+          "keyConcepts": [
+            "Full-Stack AI Engineer Design Principles",
+            "Modular Architecture & Clean Code",
+            "Environment Setup & Modern Tooling",
+            "Data Structures & Asynchronous Event Loop"
+          ],
+          "resources": [
+            {
+              "title": "Official Full-Stack AI Engineer Interactive Handbook",
+              "url": "https://developer.mozilla.org",
+              "type": "Documentation",
+              "provider": "MDN / Official Docs",
+              "duration": "5 hours"
+            },
+            {
+              "title": "Core Architecture Deep Dive",
+              "url": "https://github.com",
+              "type": "Interactive Repo",
+              "provider": "Open Source Blueprint",
+              "duration": "4 hours"
+            }
+          ],
+          "project": {
+            "title": "Full-Stack AI Engineer Foundation Engine CLI",
+            "description": "Build an extensible CLI tool implementing core modular design patterns and automated testing.",
+            "deliverables": [
+              "Modular codebase with >80% test coverage",
+              "Clean README with architecture diagram"
+            ]
+          },
+          "quizId": "quiz-path-1787150148737-1"
+        },
+        {
+          "id": "node-path-1787150148737-2",
+          "phase": "Phase 2: Deep Dive & Core Implementation",
+          "milestoneTitle": "Milestone 2: Production-Grade Implementation",
+          "title": "Generative AI & Modern Web: Advanced Patterns & API Integration",
+          "description": "Implement scalable patterns, resilient error boundaries, caching layers, and high-throughput communication.",
+          "whyRecommended": "Bridges the skill gap between toy applications and enterprise systems by implementing robust API contracts and resilience strategies tailored to Generative AI & Modern Web.",
+          "status": "locked",
+          "estimatedHours": 14,
+          "xpReward": 200,
+          "prerequisites": [
+            "node-path-1787150148737-1"
+          ],
+          "keyConcepts": [
+            "REST & GraphQL Micro-APIs",
+            "Resilient Error Handling & Retry Policies",
+            "Distributed In-Memory Caching (Redis)",
+            "Database Indexing & Query Optimization"
+          ],
+          "resources": [
+            {
+              "title": "Enterprise Web Systems & API Patterns",
+              "url": "https://dev.to",
+              "type": "Course",
+              "provider": "freeCodeCamp / Dev Hub",
+              "duration": "8 hours"
+            },
+            {
+              "title": "High Performance Caching Masterclass",
+              "url": "https://redis.io",
+              "type": "Lab",
+              "provider": "Redis University",
+              "duration": "3 hours"
+            }
+          ],
+          "project": {
+            "title": "High-Throughput Microservice API Gateway",
+            "description": "Develop a microservice with rate limiting, caching middleware, and JWT/OAuth security integration.",
+            "deliverables": [
+              "Working API with rate limiting",
+              "Benchmark report demonstrating <20ms p99 latency"
+            ]
+          },
+          "quizId": "quiz-path-1787150148737-2"
+        },
+        {
+          "id": "node-path-1787150148737-3",
+          "phase": "Phase 3: AI Augmentation & Cloud Scale",
+          "milestoneTitle": "Milestone 3: Intelligent System Augmentation",
+          "title": "AI-Powered Orchestration, RAG & Cloud Pipelines",
+          "description": "Incorporate Large Language Model APIs, vector semantic indexing, embeddings, and intelligent agents into your system.",
+          "whyRecommended": "Modern Full-Stack AI Engineer roles require hands-on proficiency with generative AI integrations, prompt engineering, and vector retrieval pipelines.",
+          "status": "locked",
+          "estimatedHours": 12,
+          "xpReward": 300,
+          "prerequisites": [
+            "node-path-1787150148737-2"
+          ],
+          "keyConcepts": [
+            "Google Gemini & OpenAI SDK Orchestration",
+            "Vector Embeddings & Semantic Search",
+            "RAG (Retrieval-Augmented Generation)",
+            "Autonomous Agent Tool Calling"
+          ],
+          "resources": [
+            {
+              "title": "Google Gemini AI Developer Course",
+              "url": "https://ai.google.dev",
+              "type": "Docs & Tutorials",
+              "provider": "Google AI",
+              "duration": "6 hours"
+            },
+            {
+              "title": "Vector Databases & Semantic Retrieval in Action",
+              "url": "https://pinecone.io",
+              "type": "Interactive Workshop",
+              "provider": "DeepLearning.AI",
+              "duration": "4 hours"
+            }
+          ],
+          "project": {
+            "title": "AI Knowledge Agent with Semantic Search",
+            "description": "Build an autonomous AI agent capable of ingesting PDF/Markdown documents, indexing them in a vector store, and answering queries with citations.",
+            "deliverables": [
+              "Vector retrieval pipeline with citation matching",
+              "Live interactive chat interface"
+            ]
+          },
+          "quizId": "quiz-path-1787150148737-3"
+        },
+        {
+          "id": "node-path-1787150148737-4",
+          "phase": "Phase 4: Capstone & Industry Mastery",
+          "milestoneTitle": "Milestone 4: Portfolio Capstone & Deployment",
+          "title": "Full-Stack AI Engineer Production Showcase & Capstone",
+          "description": "Architect, containerize, stress-test, and deploy a complete production-grade system to cloud infrastructure.",
+          "whyRecommended": "Demonstrates end-to-end mastery across all milestones, providing concrete portfolio evidence for hiring managers and technical leads.",
+          "status": "locked",
+          "estimatedHours": 10,
+          "xpReward": 400,
+          "prerequisites": [
+            "node-path-1787150148737-3"
+          ],
+          "keyConcepts": [
+            "Docker & Container Orchestration",
+            "CI/CD Automated Deployment Pipelines",
+            "Observability (Prometheus / OpenTelemetry)",
+            "Portfolio Packaging & Architecture Presentation"
+          ],
+          "resources": [
+            {
+              "title": "Production Cloud Deployment Blueprint",
+              "url": "https://aws.amazon.com",
+              "type": "Guide",
+              "provider": "AWS Architecture Center",
+              "duration": "5 hours"
+            }
+          ],
+          "project": {
+            "title": "Full-Scale Production Capstone: Full-Stack AI Engineer Platform",
+            "description": "Deploy an end-to-end cloud platform featuring AI acceleration, automated CI/CD testing, and full observability monitoring.",
+            "deliverables": [
+              "Live deployed URL with SSL",
+              "Comprehensive architecture documentation and demo video"
+            ]
+          },
+          "quizId": "quiz-path-1787150148737-4"
+        }
+      ]
+    },
+    {
+      "id": "path-1787146751028",
+      "title": "AI-Customized Path: Data Science & Analytics",
+      "category": "Modern Web Apps & LLM APIs",
+      "description": "Targeted personalized career roadmap built specifically for Beginner proficiency aiming to excel as a Data Science & Analytics.",
+      "targetLevel": "Beginner to Expert",
+      "estimatedHours": 50,
+      "progressPercentage": 25,
+      "createdAt": "2026-08-19",
+      "nodes": [
+        {
+          "id": "node-path-1787146751028-1",
+          "title": "Data Science & Analytics: Core Fundamentals & Architecture",
+          "phase": "Phase 1: Core Fundamentals",
+          "description": "Master essential principles, mental models, and foundational toolchains required for Data Science & Analytics.",
+          "status": "completed",
+          "estimatedHours": 13,
+          "xpReward": 120,
+          "keyConcepts": [
+            "Data Science & Analytics Syntax & Semantics",
+            "Environment Setup",
+            "Control Flow & Data Structures",
+            "Design Patterns"
+          ],
+          "resources": [
+            {
+              "title": "Official Data Science & Analytics Guide",
+              "url": "https://developer.mozilla.org",
+              "type": "Docs"
+            },
+            {
+              "title": "Foundational Architecture Walkthrough",
+              "url": "https://github.com",
+              "type": "Repository"
+            }
+          ],
+          "quizId": "quiz-path-1787146751028-1"
+        },
+        {
+          "id": "node-path-1787146751028-2",
+          "title": "Modern Web Apps & LLM APIs & Best Practices",
+          "phase": "Phase 2: Deep Dive",
+          "description": "Implement scalable patterns, asynchronous processing, security measures, and automated testing for Data Science & Analytics.",
+          "status": "in-progress",
+          "estimatedHours": 15,
+          "xpReward": 180,
+          "keyConcepts": [
+            "Asynchronous Workflows",
+            "API Design",
+            "Security & Data Encryption",
+            "Unit Testing"
+          ],
+          "resources": [
+            {
+              "title": "Modern Best Practices Handbook",
+              "url": "https://dev.to",
+              "type": "Guide"
+            }
+          ],
+          "quizId": "quiz-path-1787146751028-2"
+        },
+        {
+          "id": "node-path-1787146751028-3",
+          "title": "AI-Powered Workflows & Data Science & Analytics Acceleration",
+          "phase": "Phase 3: AI Augmentation",
+          "description": "Embed state-of-the-art AI models, RAG pipelines, intelligent micro-services, and automated prompts.",
+          "status": "locked",
+          "estimatedHours": 13,
+          "xpReward": 250,
+          "keyConcepts": [
+            "LLM API Orchestration",
+            "Vector Databases",
+            "Prompt Engineering",
+            "Autonomous Agents"
+          ],
+          "resources": [
+            {
+              "title": "Google Gemini Documentation",
+              "url": "https://ai.google.dev",
+              "type": "Docs"
+            }
+          ],
+          "quizId": "quiz-path-1787146751028-3"
+        },
+        {
+          "id": "node-path-1787146751028-4",
+          "title": "Data Science & Analytics Enterprise Capstone & Portfolio Project",
+          "phase": "Phase 4: Capstone & Mastery",
+          "description": "Build, optimize, containerize, and deploy a production-grade application showcasing full career readiness.",
+          "status": "locked",
+          "estimatedHours": 10,
+          "xpReward": 350,
+          "keyConcepts": [
+            "CI/CD Pipelines",
+            "Cloud Deployment (AWS/Vercel)",
+            "Performance Auditing",
+            "Portfolio Showcase"
+          ],
+          "resources": [
+            {
+              "title": "Production Deployment Checklist",
+              "url": "https://web.dev",
+              "type": "Checklist"
+            }
+          ],
+          "quizId": "quiz-path-1787146751028-4"
+        }
+      ]
+    },
+    {
+      "id": "path-1787146347483",
+      "title": "AI-Customized Path: AI & ML Specialist",
+      "category": "Modern Web Apps & LLM APIs",
+      "description": "Targeted personalized career roadmap built specifically for Intermediate proficiency aiming to excel as a AI & ML Specialist.",
+      "targetLevel": "Intermediate to Expert",
+      "estimatedHours": 50,
+      "progressPercentage": 0,
+      "createdAt": "2026-08-19",
+      "nodes": [
+        {
+          "id": "node-path-1787146347483-1",
+          "title": "AI & ML Specialist: Core Fundamentals & Architecture",
+          "phase": "Phase 1: Core Fundamentals",
+          "description": "Master essential principles, mental models, and foundational toolchains required for AI & ML Specialist.",
+          "status": "in-progress",
+          "estimatedHours": 13,
+          "xpReward": 120,
+          "keyConcepts": [
+            "AI & ML Specialist Syntax & Semantics",
+            "Environment Setup",
+            "Control Flow & Data Structures",
+            "Design Patterns"
+          ],
+          "resources": [
+            {
+              "title": "Official AI & ML Specialist Guide",
+              "url": "https://developer.mozilla.org",
+              "type": "Docs"
+            },
+            {
+              "title": "Foundational Architecture Walkthrough",
+              "url": "https://github.com",
+              "type": "Repository"
+            }
+          ],
+          "quizId": "quiz-path-1787146347483-1"
+        },
+        {
+          "id": "node-path-1787146347483-2",
+          "title": "Modern Web Apps & LLM APIs & Best Practices",
+          "phase": "Phase 2: Deep Dive",
+          "description": "Implement scalable patterns, asynchronous processing, security measures, and automated testing for AI & ML Specialist.",
+          "status": "locked",
+          "estimatedHours": 15,
+          "xpReward": 180,
+          "keyConcepts": [
+            "Asynchronous Workflows",
+            "API Design",
+            "Security & Data Encryption",
+            "Unit Testing"
+          ],
+          "resources": [
+            {
+              "title": "Modern Best Practices Handbook",
+              "url": "https://dev.to",
+              "type": "Guide"
+            }
+          ],
+          "quizId": "quiz-path-1787146347483-2"
+        },
+        {
+          "id": "node-path-1787146347483-3",
+          "title": "AI-Powered Workflows & AI & ML Specialist Acceleration",
+          "phase": "Phase 3: AI Augmentation",
+          "description": "Embed state-of-the-art AI models, RAG pipelines, intelligent micro-services, and automated prompts.",
+          "status": "locked",
+          "estimatedHours": 13,
+          "xpReward": 250,
+          "keyConcepts": [
+            "LLM API Orchestration",
+            "Vector Databases",
+            "Prompt Engineering",
+            "Autonomous Agents"
+          ],
+          "resources": [
+            {
+              "title": "Google Gemini Documentation",
+              "url": "https://ai.google.dev",
+              "type": "Docs"
+            }
+          ],
+          "quizId": "quiz-path-1787146347483-3"
+        },
+        {
+          "id": "node-path-1787146347483-4",
+          "title": "AI & ML Specialist Enterprise Capstone & Portfolio Project",
+          "phase": "Phase 4: Capstone & Mastery",
+          "description": "Build, optimize, containerize, and deploy a production-grade application showcasing full career readiness.",
+          "status": "locked",
+          "estimatedHours": 10,
+          "xpReward": 350,
+          "keyConcepts": [
+            "CI/CD Pipelines",
+            "Cloud Deployment (AWS/Vercel)",
+            "Performance Auditing",
+            "Portfolio Showcase"
+          ],
+          "resources": [
+            {
+              "title": "Production Deployment Checklist",
+              "url": "https://web.dev",
+              "type": "Checklist"
+            }
+          ],
+          "quizId": "quiz-path-1787146347483-4"
+        }
+      ]
+    },
+    {
+      "id": "path-1787145985626",
+      "progressPercentage": 0,
+      "createdAt": "2026-08-19",
+      "title": "Cybersecurity & Ethical Hacking AI Roadmap",
+      "category": "Modern Web Apps & LLM APIs",
+      "description": "Comprehensive personalized roadmap tailored for a Beginner aiming to become a Cybersecurity & Ethical Hacking professional with a specialization in Modern Web Applications and LLM APIs. This path leverages existing JavaScript/Python skills and Git/CI/CD knowledge.",
+      "targetLevel": "Beginner to Advanced",
+      "estimatedHours": 72,
+      "nodes": [
+        {
+          "id": "node-p1-1",
+          "title": "Networking & OS Essentials for Security",
+          "phase": "Phase 1: Foundations",
+          "description": "Establish a strong foundation in networking (TCP/IP, HTTP/S) and Linux operating system essentials crucial for cybersecurity. Understand how these components interact and form the basis of most web applications.",
+          "status": "todo",
+          "estimatedHours": 6,
+          "xpReward": 100,
+          "keyConcepts": [
+            "TCP/IP Model",
+            "HTTP/HTTPS Protocols",
+            "DNS",
+            "Basic Linux Commands",
+            "File Permissions",
+            "Network Tools (ping, traceroute, netstat)"
+          ],
+          "resources": [
+            {
+              "title": "CompTIA Network+ Fundamentals Course",
+              "url": "https://www.comptia.org/certifications/network",
+              "type": "Course"
+            },
+            {
+              "title": "Linux Journey",
+              "url": "https://linuxjourney.com/",
+              "type": "Interactive Tutorial"
+            },
+            {
+              "title": "HTTP: The Definitive Guide",
+              "url": "https://www.oreilly.com/library/view/http-the-definitive/059600803X/",
+              "type": "Book"
+            }
+          ],
+          "whyRecommended": "🎯 **Why this recommendation was generated for you:**\n\n1. **Target Skill Gap Closure:** Based on your current level and goal, mastering **Networking & OS Essentials for Security** addresses the core architectural gap between intermediate scripting and production engineering.\n2. **Industry Demand:** Modern engineering teams prioritize developers who understand modular component boundaries, high-throughput caching, and automated testing.\n3. **Prerequisite Sequencing:** Positioned to build directly on earlier foundation modules before tackling complex cloud and autonomous AI pipelines.\n4. **Practical Application:** Includes both curated conceptual courses and an interactive portfolio project to reinforce hands-on retention."
+        },
+        {
+          "id": "node-p1-2",
+          "title": "Introduction to Cybersecurity Principles",
+          "phase": "Phase 1: Foundations",
+          "description": "Learn the core concepts of cybersecurity including the CIA triad, common threats, vulnerabilities, and basic defense mechanisms. Understand the ethical considerations of hacking.",
+          "status": "todo",
+          "estimatedHours": 4,
+          "xpReward": 120,
+          "keyConcepts": [
+            "CIA Triad (Confidentiality, Integrity, Availability)",
+            "Threats, Vulnerabilities, Risks",
+            "Malware Types",
+            "Social Engineering",
+            "Ethical Hacking Concepts"
+          ],
+          "resources": [
+            {
+              "title": "Cybrary: Introduction to Cybersecurity",
+              "url": "https://www.cybrary.it/course/intro-to-cybersecurity/",
+              "type": "Course"
+            },
+            {
+              "title": "NIST Cybersecurity Framework",
+              "url": "https://www.nist.gov/cyberframework",
+              "type": "Documentation"
+            }
+          ]
+        },
+        {
+          "id": "node-p1-3",
+          "title": "Python for Security Scripting",
+          "phase": "Phase 1: Foundations",
+          "description": "Leverage existing Python skills to write basic security scripts. Focus on network scanning, data parsing, and automating simple tasks relevant to security assessments.",
+          "status": "todo",
+          "estimatedHours": 4,
+          "xpReward": 130,
+          "keyConcepts": [
+            "Python Libraries (requests, sockets, scapy)",
+            "Scripting for Automation",
+            "Basic Network Scanners",
+            "File I/O for Log Analysis"
+          ],
+          "resources": [
+            {
+              "title": "Black Hat Python: Python Programming for Hackers and Pentesters",
+              "url": "https://www.amazon.com/Black-Hat-Python-Programming-Pentesters/dp/1593275900",
+              "type": "Book"
+            },
+            {
+              "title": "Automate the Boring Stuff with Python",
+              "url": "https://automatetheboringstuff.com/",
+              "type": "Book/Course"
+            }
+          ]
+        },
+        {
+          "id": "node-p1-4",
+          "title": "Web Technologies for Attackers",
+          "phase": "Phase 1: Foundations",
+          "description": "Dive deep into web technologies (HTML, CSS, JavaScript, HTTP) from an attacker's perspective, understanding how they can be manipulated and abused. This builds upon your existing web dev skills.",
+          "status": "todo",
+          "estimatedHours": 4,
+          "xpReward": 150,
+          "keyConcepts": [
+            "HTTP Methods (GET, POST, PUT, DELETE)",
+            "Cookies & Sessions",
+            "Web Authentication Mechanisms",
+            "Client-Side vs. Server-Side Rendering",
+            "Developer Tools for Inspection"
+          ],
+          "resources": [
+            {
+              "title": "MDN Web Docs: HTTP",
+              "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+              "type": "Documentation"
+            },
+            {
+              "title": "PortSwigger Web Security Academy: Web Fundamentals",
+              "url": "https://portswigger.net/web-security/all-labs#web-fundamentals",
+              "type": "Interactive Labs"
+            }
+          ]
+        },
+        {
+          "id": "node-p2-1",
+          "title": "OWASP Top 10 & Web Application Vulnerabilities",
+          "phase": "Phase 2: Intermediate Concepts",
+          "description": "Understand the most critical web application security risks as identified by the OWASP Top 10. Learn to identify and exploit common vulnerabilities like Injection, XSS, and Broken Authentication.",
+          "status": "todo",
+          "estimatedHours": 6,
+          "xpReward": 200,
+          "keyConcepts": [
+            "OWASP Top 10 (2021)",
+            "SQL Injection",
+            "Cross-Site Scripting (XSS)",
+            "Broken Authentication/Access Control",
+            "Security Misconfiguration",
+            "Insecure Design"
+          ],
+          "resources": [
+            {
+              "title": "OWASP Top 10 Official Document",
+              "url": "https://owasp.org/www-project-top-ten/",
+              "type": "Documentation"
+            },
+            {
+              "title": "PortSwigger Web Security Academy: Server-side Topics",
+              "url": "https://portswigger.net/web-security/all-labs#server-side-topics",
+              "type": "Interactive Labs"
+            }
+          ]
+        },
+        {
+          "id": "node-p2-2",
+          "title": "Intercepting Proxies & Hands-on Exploitation",
+          "phase": "Phase 2: Intermediate Concepts",
+          "description": "Master the use of intercepting proxies like Burp Suite Community Edition. Learn to capture, inspect, modify, and replay HTTP requests to find and exploit web vulnerabilities.",
+          "status": "todo",
+          "estimatedHours": 6,
+          "xpReward": 220,
+          "keyConcepts": [
+            "Burp Suite (Proxy, Repeater, Intruder)",
+            "Request/Response Manipulation",
+            "Encoding/Decoding",
+            "Session Management Testing",
+            "Content Discovery"
+          ],
+          "resources": [
+            {
+              "title": "Burp Suite Documentation & Tutorials",
+              "url": "https://portswigger.net/burp/documentation",
+              "type": "Documentation"
+            },
+            {
+              "title": "Web Application Hacker's Handbook (Chapter on Burp Suite)",
+              "url": "https://www.wiley.com/en-us/The+Web+Application+Hacker's+Handbook%3A+Finding+and+Exploiting+Security+Flaws%2C+2nd+Edition-p-9781118026472",
+              "type": "Book"
+            }
+          ]
+        },
+        {
+          "id": "node-p2-3",
+          "title": "API Security Fundamentals",
+          "phase": "Phase 2: Intermediate Concepts",
+          "description": "Focus on the unique security challenges of RESTful and GraphQL APIs. Understand common API vulnerabilities, authentication mechanisms (OAuth, JWT), and best practices for securing APIs.",
+          "status": "todo",
+          "estimatedHours": 6,
+          "xpReward": 240,
+          "keyConcepts": [
+            "REST API Principles",
+            "GraphQL Security",
+            "JSON Web Tokens (JWT)",
+            "OAuth 2.0 & OpenID Connect",
+            "API Authorization Bypass",
+            "API Rate Limiting"
+          ],
+          "resources": [
+            {
+              "title": "OWASP API Security Top 10",
+              "url": "https://owasp.org/www-project-api-security/",
+              "type": "Documentation"
+            },
+            {
+              "title": "Postman Security Testing Guide",
+              "url": "https://www.postman.com/security/",
+              "type": "Documentation"
+            }
+          ]
+        },
+        {
+          "id": "node-p2-4",
+          "title": "Cloud Security Basics for Web Applications",
+          "phase": "Phase 2: Intermediate Concepts",
+          "description": "Gain an understanding of cloud security concepts relevant to modern web applications hosted on platforms like AWS, Azure, or GCP. Focus on common misconfigurations and attack vectors.",
+          "status": "todo",
+          "estimatedHours": 6,
+          "xpReward": 250,
+          "keyConcepts": [
+            "Shared Responsibility Model",
+            "IAM (Identity and Access Management)",
+            "S3 Bucket Misconfigurations",
+            "Security Groups/Firewalls",
+            "Cloud Computing Basics"
+          ],
+          "resources": [
+            {
+              "title": "OWASP Cloud Security Top 10",
+              "url": "https://owasp.org/www-project-cloud-security-top-10/",
+              "type": "Documentation"
+            },
+            {
+              "title": "AWS Security Best Practices",
+              "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-security-best-practices/aws-security-best-practices.html",
+              "type": "Documentation"
+            }
+          ]
+        },
+        {
+          "id": "node-p3-1",
+          "title": "LLM API Architecture & Interaction Security",
+          "phase": "Phase 3: Specialization & Advanced Techniques",
+          "description": "Understand the architecture of Large Language Models (LLMs) and how they are integrated into web applications via APIs. Identify the unique security considerations and attack surface created by LLM APIs.",
+          "status": "todo",
+          "estimatedHours": 5,
+          "xpReward": 300,
+          "keyConcepts": [
+            "LLM Basics (Tokens, Embeddings, Prompts)",
+            "API Gateway Interaction",
+            "Model-as-a-Service Security",
+            "Data Flow in LLM-integrated Apps",
+            "Trust Boundaries"
+          ],
+          "resources": [
+            {
+              "title": "OWASP Top 10 for Large Language Model Applications",
+              "url": "https://owasp.org/www-project-llm-top-10/",
+              "type": "Documentation"
+            },
+            {
+              "title": "OpenAI API Documentation (Security Section)",
+              "url": "https://platform.openai.com/docs/guides/safety",
+              "type": "Documentation"
+            }
+          ]
+        },
+        {
+          "id": "node-p3-2",
+          "title": "Prompt Engineering & Injection Attacks",
+          "phase": "Phase 3: Specialization & Advanced Techniques",
+          "description": "Delve into prompt engineering techniques and, more importantly, prompt injection attacks. Learn how malicious prompts can bypass safety filters, extract sensitive data, or manipulate LLM behavior.",
+          "status": "todo",
+          "estimatedHours": 5,
+          "xpReward": 320,
+          "keyConcepts": [
+            "Direct Prompt Injection",
+            "Indirect Prompt Injection",
+            "Role-Playing Attacks",
+            "Data Exfiltration via Prompts",
+            "Defensive Prompt Engineering"
+          ],
+          "resources": [
+            {
+              "title": "Awesome-LLM-Hacking",
+              "url": "https://github.com/0xrb/awesome-llm-hacking",
+              "type": "Repository"
+            },
+            {
+              "title": "Gandalf by Lakera AI (LLM hacking game)",
+              "url": "https://gandalf.lakera.ai/",
+              "type": "Interactive Game"
+            }
+          ]
+        },
+        {
+          "id": "node-p3-3",
+          "title": "Data Privacy & Exfiltration in LLM APIs",
+          "phase": "Phase 3: Specialization & Advanced Techniques",
+          "description": "Examine the risks associated with sensitive data handling when interacting with LLM APIs. Understand how data can be exfiltrated or inadvertently exposed, and explore mitigation strategies.",
+          "status": "todo",
+          "estimatedHours": 4,
+          "xpReward": 340,
+          "keyConcepts": [
+            "Training Data Poisoning",
+            "Data Leakage (from responses)",
+            "PII Handling in LLMs",
+            "Anonymization Techniques",
+            "Logging & Monitoring for LLM Interactions"
+          ],
+          "resources": [
+            {
+              "title": "Practical LLM Security",
+              "url": "https://goc.github.io/llm-security-course/10-securing-data-and-privacy.html",
+              "type": "Course/Documentation"
+            }
+          ]
+        },
+        {
+          "id": "node-p3-4",
+          "title": "Adversarial AI & Model Poisoning (Introduction)",
+          "phase": "Phase 3: Specialization & Advanced Techniques",
+          "description": "Get a high-level overview of broader adversarial AI concepts beyond just LLMs, including model poisoning and evasion attacks against machine learning models, providing context for securing AI systems.",
+          "status": "todo",
+          "estimatedHours": 4,
+          "xpReward": 350,
+          "keyConcepts": [
+            "Adversarial Examples",
+            "Data Poisoning Attacks",
+            "Model Evasion",
+            "Transferability of Attacks",
+            "Robustness of AI Models"
+          ],
+          "resources": [
+            {
+              "title": "MIT 6.S191 Introduction to Deep Learning (Lecture on Adversarial Examples)",
+              "url": "https://www.youtube.com/watch?v=FjIuM-m4x6g",
+              "type": "Video Lecture"
+            },
+            {
+              "title": "IBM AI Explainability 360 (related to robustness)",
+              "url": "https://developer.ibm.com/exchanges/data/ai-explainability/",
+              "type": "Tool/Documentation"
+            }
+          ]
+        },
+        {
+          "id": "node-p4-1",
+          "title": "Advanced CTF & Bug Bounty Methodologies",
+          "phase": "Phase 4: Capstone & Portfolio",
+          "description": "Apply all learned skills in realistic Capture The Flag (CTF) challenges focused on web and API hacking. Understand bug bounty program methodologies and report writing.",
+          "status": "todo",
+          "estimatedHours": 8,
+          "xpReward": 400,
+          "keyConcepts": [
+            "CTF Strategies",
+            "Bug Bounty Reconnaissance",
+            "Vulnerability Chaining",
+            "Proof-of-Concept (PoC) Development",
+            "Reporting Best Practices"
+          ],
+          "resources": [
+            {
+              "title": "Hack The Box (Web Hacking)",
+              "url": "https://www.hackthebox.com/",
+              "type": "Platform"
+            },
+            {
+              "title": "TryHackMe (Web Fundamentals, API Security paths)",
+              "url": "https://tryhackme.com/",
+              "type": "Platform"
+            },
+            {
+              "title": "HackerOne Hacker's Handbook",
+              "url": "https://www.hackerone.com/resources/hacker-handbook",
+              "type": "Documentation"
+            }
+          ]
+        },
+        {
+          "id": "node-p4-2",
+          "title": "Secure LLM Application Development Project",
+          "phase": "Phase 4: Capstone & Portfolio",
+          "description": "Develop a small web application that integrates an LLM API, consciously implementing security best practices learned throughout the path. Showcase both offensive (testing) and defensive (secure coding) skills.",
+          "status": "todo",
+          "estimatedHours": 10,
+          "xpReward": 450,
+          "keyConcepts": [
+            "Secure Code Development (JavaScript/Python)",
+            "Input Validation for LLM Prompts",
+            "Output Sanitization",
+            "API Key Management",
+            "Rate Limiting & Access Control for LLM Endpoints",
+            "Monitoring & Logging for LLM Abuse"
+          ],
+          "resources": [
+            {
+              "title": "Secure Coding Guidelines (OWASP)",
+              "url": "https://owasp.org/www-project-secure-coding-guidelines/",
+              "type": "Documentation"
+            },
+            {
+              "title": "Build a secure AI application",
+              "url": "https://goc.github.io/llm-security-course/11-building-secure-llm-applications.html",
+              "type": "Course/Documentation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "path-1787145245375",
+      "title": "AI-Customized Path: Full-Stack Engineering & AI",
+      "category": "Modern Web Apps & LLM APIs",
+      "description": "Targeted personalized career roadmap built specifically for Advanced proficiency aiming to excel as a Full-Stack Engineering & AI.",
+      "targetLevel": "Advanced to Expert",
+      "estimatedHours": 50,
+      "progressPercentage": 0,
+      "createdAt": "2026-08-19",
+      "nodes": [
+        {
+          "id": "node-path-1787145245375-1",
+          "title": "Full-Stack Engineering & AI: Core Fundamentals & Architecture",
+          "phase": "Phase 1: Core Fundamentals",
+          "description": "Master essential principles, mental models, and foundational toolchains required for Full-Stack Engineering & AI.",
+          "status": "in-progress",
+          "estimatedHours": 13,
+          "xpReward": 120,
+          "keyConcepts": [
+            "Full-Stack Engineering & AI Syntax & Semantics",
+            "Environment Setup",
+            "Control Flow & Data Structures",
+            "Design Patterns"
+          ],
+          "resources": [
+            {
+              "title": "Official Full-Stack Engineering & AI Guide",
+              "url": "https://developer.mozilla.org",
+              "type": "Docs"
+            },
+            {
+              "title": "Foundational Architecture Walkthrough",
+              "url": "https://github.com",
+              "type": "Repository"
+            }
+          ],
+          "quizId": "quiz-path-1787145245375-1"
+        },
+        {
+          "id": "node-path-1787145245375-2",
+          "title": "Modern Web Apps & LLM APIs & Best Practices",
+          "phase": "Phase 2: Deep Dive",
+          "description": "Implement scalable patterns, asynchronous processing, security measures, and automated testing for Full-Stack Engineering & AI.",
+          "status": "locked",
+          "estimatedHours": 15,
+          "xpReward": 180,
+          "keyConcepts": [
+            "Asynchronous Workflows",
+            "API Design",
+            "Security & Data Encryption",
+            "Unit Testing"
+          ],
+          "resources": [
+            {
+              "title": "Modern Best Practices Handbook",
+              "url": "https://dev.to",
+              "type": "Guide"
+            }
+          ],
+          "quizId": "quiz-path-1787145245375-2"
+        },
+        {
+          "id": "node-path-1787145245375-3",
+          "title": "AI-Powered Workflows & Full-Stack Engineering & AI Acceleration",
+          "phase": "Phase 3: AI Augmentation",
+          "description": "Embed state-of-the-art AI models, RAG pipelines, intelligent micro-services, and automated prompts.",
+          "status": "locked",
+          "estimatedHours": 13,
+          "xpReward": 250,
+          "keyConcepts": [
+            "LLM API Orchestration",
+            "Vector Databases",
+            "Prompt Engineering",
+            "Autonomous Agents"
+          ],
+          "resources": [
+            {
+              "title": "Google Gemini Documentation",
+              "url": "https://ai.google.dev",
+              "type": "Docs"
+            }
+          ],
+          "quizId": "quiz-path-1787145245375-3"
+        },
+        {
+          "id": "node-path-1787145245375-4",
+          "title": "Full-Stack Engineering & AI Enterprise Capstone & Portfolio Project",
+          "phase": "Phase 4: Capstone & Mastery",
+          "description": "Build, optimize, containerize, and deploy a production-grade application showcasing full career readiness.",
+          "status": "locked",
+          "estimatedHours": 10,
+          "xpReward": 350,
+          "keyConcepts": [
+            "CI/CD Pipelines",
+            "Cloud Deployment (AWS/Vercel)",
+            "Performance Auditing",
+            "Portfolio Showcase"
+          ],
+          "resources": [
+            {
+              "title": "Production Deployment Checklist",
+              "url": "https://web.dev",
+              "type": "Checklist"
+            }
+          ],
+          "quizId": "quiz-path-1787145245375-4"
+        }
+      ]
+    },
+    {
+      "id": "path-1787144194046",
+      "title": "AI-Customized Path: game ai",
+      "category": "Modern Web Apps & LLM APIs",
+      "description": "Targeted personalized career roadmap built specifically for Beginner proficiency aiming to excel as a game ai.",
+      "targetLevel": "Beginner to Expert",
+      "estimatedHours": 50,
+      "progressPercentage": 25,
+      "createdAt": "2026-08-19",
+      "nodes": [
+        {
+          "id": "node-path-1787144194046-1",
+          "title": "game ai: Core Fundamentals & Architecture",
+          "phase": "Phase 1: Core Fundamentals",
+          "description": "Master essential principles, mental models, and foundational toolchains required for game ai.",
+          "status": "in-progress",
+          "estimatedHours": 13,
+          "xpReward": 120,
+          "keyConcepts": [
+            "game ai Syntax & Semantics",
+            "Environment Setup",
+            "Control Flow & Data Structures",
+            "Design Patterns"
+          ],
+          "resources": [
+            {
+              "title": "Official game ai Guide",
+              "url": "https://developer.mozilla.org",
+              "type": "Docs"
+            },
+            {
+              "title": "Foundational Architecture Walkthrough",
+              "url": "https://github.com",
+              "type": "Repository"
+            }
+          ],
+          "quizId": "quiz-path-1787144194046-1"
+        },
+        {
+          "id": "node-path-1787144194046-2",
+          "title": "Modern Web Apps & LLM APIs & Best Practices",
+          "phase": "Phase 2: Deep Dive",
+          "description": "Implement scalable patterns, asynchronous processing, security measures, and automated testing for game ai.",
+          "status": "locked",
+          "estimatedHours": 15,
+          "xpReward": 180,
+          "keyConcepts": [
+            "Asynchronous Workflows",
+            "API Design",
+            "Security & Data Encryption",
+            "Unit Testing"
+          ],
+          "resources": [
+            {
+              "title": "Modern Best Practices Handbook",
+              "url": "https://dev.to",
+              "type": "Guide"
+            }
+          ],
+          "quizId": "quiz-path-1787144194046-2"
+        },
+        {
+          "id": "node-path-1787144194046-3",
+          "title": "AI-Powered Workflows & game ai Acceleration",
+          "phase": "Phase 3: AI Augmentation",
+          "description": "Embed state-of-the-art AI models, RAG pipelines, intelligent micro-services, and automated prompts.",
+          "status": "completed",
+          "estimatedHours": 13,
+          "xpReward": 250,
+          "keyConcepts": [
+            "LLM API Orchestration",
+            "Vector Databases",
+            "Prompt Engineering",
+            "Autonomous Agents"
+          ],
+          "resources": [
+            {
+              "title": "Google Gemini Documentation",
+              "url": "https://ai.google.dev",
+              "type": "Docs"
+            }
+          ],
+          "quizId": "quiz-path-1787144194046-3"
+        },
+        {
+          "id": "node-path-1787144194046-4",
+          "title": "game ai Enterprise Capstone & Portfolio Project",
+          "phase": "Phase 4: Capstone & Mastery",
+          "description": "Build, optimize, containerize, and deploy a production-grade application showcasing full career readiness.",
+          "status": "in-progress",
+          "estimatedHours": 10,
+          "xpReward": 350,
+          "keyConcepts": [
+            "CI/CD Pipelines",
+            "Cloud Deployment (AWS/Vercel)",
+            "Performance Auditing",
+            "Portfolio Showcase"
+          ],
+          "resources": [
+            {
+              "title": "Production Deployment Checklist",
+              "url": "https://web.dev",
+              "type": "Checklist"
+            }
+          ],
+          "quizId": "quiz-path-1787144194046-4"
+        }
+      ]
+    },
+    {
+      "id": "path-1786783885114",
+      "title": "AI-Customized Path: AI & ML Specialist",
+      "category": "Modern Web Apps & LLM APIs",
+      "description": "Targeted personalized career roadmap built specifically for Beginner proficiency aiming to excel as a AI & ML Specialist.",
+      "targetLevel": "Beginner to Expert",
+      "estimatedHours": 50,
+      "progressPercentage": 0,
+      "createdAt": "2026-08-15",
+      "nodes": [
+        {
+          "id": "node-path-1786783885114-1",
+          "title": "AI & ML Specialist: Core Fundamentals & Architecture",
+          "phase": "Phase 1: Core Fundamentals",
+          "description": "Master essential principles, mental models, and foundational toolchains required for AI & ML Specialist.",
+          "status": "in-progress",
+          "estimatedHours": 13,
+          "xpReward": 120,
+          "keyConcepts": [
+            "AI & ML Specialist Syntax & Semantics",
+            "Environment Setup",
+            "Control Flow & Data Structures",
+            "Design Patterns"
+          ],
+          "resources": [
+            {
+              "title": "Official AI & ML Specialist Guide",
+              "url": "https://developer.mozilla.org",
+              "type": "Docs"
+            },
+            {
+              "title": "Foundational Architecture Walkthrough",
+              "url": "https://github.com",
+              "type": "Repository"
+            }
+          ],
+          "quizId": "quiz-path-1786783885114-1"
+        },
+        {
+          "id": "node-path-1786783885114-2",
+          "title": "Modern Web Apps & LLM APIs & Best Practices",
+          "phase": "Phase 2: Deep Dive",
+          "description": "Implement scalable patterns, asynchronous processing, security measures, and automated testing for AI & ML Specialist.",
+          "status": "locked",
+          "estimatedHours": 15,
+          "xpReward": 180,
+          "keyConcepts": [
+            "Asynchronous Workflows",
+            "API Design",
+            "Security & Data Encryption",
+            "Unit Testing"
+          ],
+          "resources": [
+            {
+              "title": "Modern Best Practices Handbook",
+              "url": "https://dev.to",
+              "type": "Guide"
+            }
+          ],
+          "quizId": "quiz-path-1786783885114-2"
+        },
+        {
+          "id": "node-path-1786783885114-3",
+          "title": "AI-Powered Workflows & AI & ML Specialist Acceleration",
+          "phase": "Phase 3: AI Augmentation",
+          "description": "Embed state-of-the-art AI models, RAG pipelines, intelligent micro-services, and automated prompts.",
+          "status": "locked",
+          "estimatedHours": 13,
+          "xpReward": 250,
+          "keyConcepts": [
+            "LLM API Orchestration",
+            "Vector Databases",
+            "Prompt Engineering",
+            "Autonomous Agents"
+          ],
+          "resources": [
+            {
+              "title": "Google Gemini Documentation",
+              "url": "https://ai.google.dev",
+              "type": "Docs"
+            }
+          ],
+          "quizId": "quiz-path-1786783885114-3"
+        },
+        {
+          "id": "node-path-1786783885114-4",
+          "title": "AI & ML Specialist Enterprise Capstone & Portfolio Project",
+          "phase": "Phase 4: Capstone & Mastery",
+          "description": "Build, optimize, containerize, and deploy a production-grade application showcasing full career readiness.",
+          "status": "locked",
+          "estimatedHours": 10,
+          "xpReward": 350,
+          "keyConcepts": [
+            "CI/CD Pipelines",
+            "Cloud Deployment (AWS/Vercel)",
+            "Performance Auditing",
+            "Portfolio Showcase"
+          ],
+          "resources": [
+            {
+              "title": "Production Deployment Checklist",
+              "url": "https://web.dev",
+              "type": "Checklist"
+            }
+          ],
+          "quizId": "quiz-path-1786783885114-4"
+        }
+      ]
+    },
+    {
+      "id": "path-webdev",
+      "title": "Full-Stack Web Engineering & Modern AI",
+      "category": "Software Development",
+      "description": "Master modern React, Node.js backend architectures, RESTful APIs, databases, and embedded AI workflows.",
+      "targetLevel": "Intermediate to Advanced",
+      "estimatedHours": 45,
+      "progressPercentage": 40,
+      "createdAt": "2026-08-01",
+      "nodes": [
+        {
+          "id": "node-1",
+          "title": "Modern JavaScript (ES6+) & TypeScript Basics",
+          "phase": "Phase 1: Foundations",
+          "description": "Async/await, promises, functional methods, modules, type safety, and modern tooling.",
+          "status": "completed",
+          "estimatedHours": 6,
+          "xpReward": 100,
+          "keyConcepts": [
+            "Async/Await",
+            "TypeScript Interfaces",
+            "Modules",
+            "Closures"
+          ],
+          "resources": [
+            {
+              "title": "MDN JS Guide",
+              "url": "https://developer.mozilla.org",
+              "type": "Documentation"
+            },
+            {
+              "title": "TypeScript Handbook",
+              "url": "https://typescriptlang.org",
+              "type": "Docs"
+            }
+          ],
+          "quizId": "quiz-node-1"
+        },
+        {
+          "id": "node-2",
+          "title": "React 19 & Component Architecture",
+          "phase": "Phase 1: Foundations",
+          "description": "Hooks, state management, memoization, custom hooks, dynamic rendering, and styling patterns.",
+          "status": "completed",
+          "estimatedHours": 8,
+          "xpReward": 150,
+          "keyConcepts": [
+            "useState/useEffect",
+            "Custom Hooks",
+            "Context API",
+            "Component Lifecycle"
+          ],
+          "resources": [
+            {
+              "title": "React Official Docs",
+              "url": "https://react.dev",
+              "type": "Docs"
+            },
+            {
+              "title": "Interactive React Scenarios",
+              "url": "https://react.dev/learn",
+              "type": "Tutorial"
+            }
+          ],
+          "quizId": "quiz-node-2"
+        },
+        {
+          "id": "node-3",
+          "title": "Node.js REST API & Database Integration",
+          "phase": "Phase 2: Core Backend",
+          "description": "Build robust Express APIs, authentication middleware, error handling, ORM/querying, and SQLite.",
+          "status": "in-progress",
+          "estimatedHours": 10,
+          "xpReward": 200,
+          "keyConcepts": [
+            "Express Middleware",
+            "REST Endpoints",
+            "SQLite / PostgreSQL",
+            "JWT Auth"
+          ],
+          "resources": [
+            {
+              "title": "Express.js Guide",
+              "url": "https://expressjs.com",
+              "type": "Documentation"
+            },
+            {
+              "title": "RESTful API Best Practices",
+              "url": "https://restfulapi.net",
+              "type": "Guide"
+            }
+          ],
+          "quizId": "quiz-node-3"
+        },
+        {
+          "id": "node-4",
+          "title": "LLM API Integration & RAG Workflows",
+          "phase": "Phase 3: AI Integration",
+          "description": "Connect Gemini/OpenAI APIs, prompt engineering, vector embeddings, context window management, and fallback handlers.",
+          "status": "locked",
+          "estimatedHours": 12,
+          "xpReward": 250,
+          "keyConcepts": [
+            "Gemini API",
+            "Prompt Engineering",
+            "Vector Search",
+            "AI Chat Agents"
+          ],
+          "resources": [
+            {
+              "title": "Google Gemini AI SDK",
+              "url": "https://ai.google.dev",
+              "type": "Docs"
+            },
+            {
+              "title": "Prompt Design Strategies",
+              "url": "https://ai.google.dev/docs",
+              "type": "Guide"
+            }
+          ],
+          "quizId": "quiz-node-4"
+        },
+        {
+          "id": "node-5",
+          "title": "Full-Stack AI Capstone Project",
+          "phase": "Phase 4: Production Deployment",
+          "description": "Deploy production-grade full-stack app with containerization, CI/CD, performance monitoring, and domain integration.",
+          "status": "locked",
+          "estimatedHours": 9,
+          "xpReward": 300,
+          "keyConcepts": [
+            "Docker",
+            "Vercel / Render Deployment",
+            "Logging & Security",
+            "Performance Tuning"
+          ],
+          "resources": [
+            {
+              "title": "Deploying Full-Stack Apps",
+              "url": "https://vercel.com/docs",
+              "type": "Guide"
+            }
+          ],
+          "quizId": "quiz-node-5"
+        }
+      ]
+    },
+    {
+      "id": "path-aiml",
+      "title": "AI & Machine Learning Engineering Specialist",
+      "category": "Artificial Intelligence",
+      "description": "From Python fundamentals and mathematical prerequisites to deep learning, Transformer architectures, and LLM fine-tuning.",
+      "targetLevel": "Beginner to Advanced",
+      "estimatedHours": 60,
+      "progressPercentage": 15,
+      "createdAt": "2026-08-05",
+      "nodes": [
+        {
+          "id": "node-ml-1",
+          "title": "Python for Data & Linear Algebra Foundations",
+          "phase": "Phase 1: Math & Code",
+          "description": "NumPy, Pandas, Matrix operations, Vector calculus, and data manipulation.",
+          "status": "completed",
+          "estimatedHours": 8,
+          "xpReward": 100,
+          "keyConcepts": [
+            "NumPy Arrays",
+            "Pandas DataFrames",
+            "Dot Products",
+            "Eigenvalues"
+          ],
+          "resources": [
+            {
+              "title": "NumPy Documentation",
+              "url": "https://numpy.org",
+              "type": "Docs"
+            }
+          ],
+          "quizId": "quiz-node-ml-1"
+        },
+        {
+          "id": "node-ml-2",
+          "title": "Supervised & Unsupervised ML Algorithms",
+          "phase": "Phase 1: Machine Learning",
+          "description": "Regression, Decision Trees, SVMs, K-Means Clustering, and Evaluation Metrics.",
+          "status": "in-progress",
+          "estimatedHours": 12,
+          "xpReward": 180,
+          "keyConcepts": [
+            "Scikit-Learn",
+            "Gradient Descent",
+            "Cross-Validation",
+            "Confusion Matrix"
+          ],
+          "resources": [
+            {
+              "title": "Scikit-Learn User Guide",
+              "url": "https://scikit-learn.org",
+              "type": "Docs"
+            }
+          ],
+          "quizId": "quiz-node-ml-2"
+        },
+        {
+          "id": "node-ml-3",
+          "title": "Deep Learning & PyTorch Architectures",
+          "phase": "Phase 2: Deep Learning",
+          "description": "Neural Networks, Backpropagation, CNNs, RNNs, PyTorch Tensors, and GPU acceleration.",
+          "status": "locked",
+          "estimatedHours": 15,
+          "xpReward": 220,
+          "keyConcepts": [
+            "PyTorch Modules",
+            "Loss Functions",
+            "Optimizers (AdamW)",
+            "TensorBoard"
+          ],
+          "resources": [
+            {
+              "title": "PyTorch Tutorials",
+              "url": "https://pytorch.org/tutorials",
+              "type": "Tutorial"
+            }
+          ],
+          "quizId": "quiz-node-ml-3"
+        },
+        {
+          "id": "node-ml-4",
+          "title": "Transformers, Attention & LLMs",
+          "phase": "Phase 3: Generative AI",
+          "description": "Self-attention mechanism, Multi-head attention, Hugging Face Transformers, and Fine-tuning techniques (LoRA/QLoRA).",
+          "status": "locked",
+          "estimatedHours": 15,
+          "xpReward": 300,
+          "keyConcepts": [
+            "Attention Mechanism",
+            "Hugging Face",
+            "LoRA Fine-tuning",
+            "Quantization"
+          ],
+          "resources": [
+            {
+              "title": "Hugging Face Course",
+              "url": "https://huggingface.co/course",
+              "type": "Course"
+            }
+          ],
+          "quizId": "quiz-node-ml-4"
+        }
+      ]
+    }
+  ],
+  "quizzes": {
+    "quiz-node-1": {
+      "nodeId": "node-1",
+      "title": "Modern JS & TypeScript Knowledge Check",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "What is the primary difference between `const` and `let` in ES6?",
+          "options": [
+            "`const` creates global variables, `let` creates local ones",
+            "`const` variable references cannot be reassigned after declaration",
+            "`let` cannot be used inside loops",
+            "`const` automatically freezes nested objects"
+          ],
+          "correctIndex": 1,
+          "explanation": "`const` prevents reassignment of the variable identifier, whereas `let` allows reassigning new values."
+        },
+        {
+          "id": "q2",
+          "question": "Which array method returns a new array with elements that satisfy a condition?",
+          "options": [
+            "forEach()",
+            "map()",
+            "filter()",
+            "reduce()"
+          ],
+          "correctIndex": 2,
+          "explanation": "`filter()` evaluates a predicate function for each element and returns a new array containing matching elements."
+        },
+        {
+          "id": "q3",
+          "question": "How does `async/await` interact with JavaScript Promises?",
+          "options": [
+            "It runs code in a separate multi-threaded OS process",
+            "It is syntactic sugar built on top of Promises for cleaner asynchronous code",
+            "It replaces the event loop entirely",
+            "It only works with XMLHttpRequests"
+          ],
+          "correctIndex": 1,
+          "explanation": "`async/await` allows writing asynchronous Promise-based code using synchronous-like syntax."
+        }
+      ]
+    },
+    "quiz-node-2": {
+      "nodeId": "node-2",
+      "title": "React 19 Hooks & State Assessment",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "When does the callback passed to `useEffect` run by default when no dependency array is supplied?",
+          "options": [
+            "Only once when the component mounts",
+            "After every single render of the component",
+            "Never, unless manually triggered",
+            "Only when props change"
+          ],
+          "correctIndex": 1,
+          "explanation": "Without a dependency array `[]`, `useEffect` executes after every component render."
+        },
+        {
+          "id": "q2",
+          "question": "What is the purpose of the `useCallback` hook in React?",
+          "options": [
+            "To cache the result of an expensive calculation",
+            "To memoize a callback function instance between renders",
+            "To handle HTTP fetch requests",
+            "To sync state directly with localStorage"
+          ],
+          "correctIndex": 1,
+          "explanation": "`useCallback` returns a memoized version of the callback function that only changes when one of its dependencies changes."
+        }
+      ]
+    },
+    "quiz-node-3": {
+      "nodeId": "node-3",
+      "title": "Express Backend & API Security Test",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "In Express.js, what is the role of the `next()` function inside middleware?",
+          "options": [
+            "It restarts the server",
+            "It passes control to the next middleware function in the stack",
+            "It closes the HTTP response immediately",
+            "It parses JSON payload body"
+          ],
+          "correctIndex": 1,
+          "explanation": "Calling `next()` invokes the next middleware function in the pipeline."
+        },
+        {
+          "id": "q2",
+          "question": "Which HTTP header is commonly used to send JWT bearer tokens?",
+          "options": [
+            "Content-Type",
+            "Authorization",
+            "Accept",
+            "X-Requested-With"
+          ],
+          "correctIndex": 1,
+          "explanation": "JWTs are typically transmitted in the `Authorization` header using the `Bearer <token>` format."
+        }
+      ]
+    },
+    "node-1": {
+      "nodeId": "node-1",
+      "title": "Modern JavaScript (ES6+) & TypeScript Basics Knowledge Check",
+      "questions": [
+        {
+          "id": "q-node-1-1",
+          "question": "What is a primary principle in Async/Await?",
+          "options": [
+            "Properly isolating components and using structured interfaces",
+            "Executing all code synchronously on a single blocking thread",
+            "Hardcoding production secrets directly into client-side bundles",
+            "Disabling error logging to improve rendering performance"
+          ],
+          "correctIndex": 0,
+          "explanation": "Isolating components and defining clear API boundaries ensures maintainable, scalable software."
+        },
+        {
+          "id": "q-node-1-2",
+          "question": "When implementing TypeScript Interfaces, why is error handling vital?",
+          "options": [
+            "It reduces file size on disk",
+            "It prevents application crashes and provides helpful diagnostics to users/developers",
+            "It forces the CPU to run 2x faster",
+            "It automatically generates database tables"
+          ],
+          "correctIndex": 1,
+          "explanation": "Proper error handling ensures resilience, fault-tolerance, and graceful degradation during unexpected runtime conditions."
+        }
+      ]
+    },
+    "node-path-1787144194046-3": {
+      "nodeId": "node-path-1787144194046-3",
+      "title": "AI-Powered Workflows & game ai Acceleration Knowledge Check",
+      "questions": [
+        {
+          "id": "q-node-path-1787144194046-3-1",
+          "question": "What is a primary principle in LLM API Orchestration?",
+          "options": [
+            "Properly isolating components and using structured interfaces",
+            "Executing all code synchronously on a single blocking thread",
+            "Hardcoding production secrets directly into client-side bundles",
+            "Disabling error logging to improve rendering performance"
+          ],
+          "correctIndex": 0,
+          "explanation": "Isolating components and defining clear API boundaries ensures maintainable, scalable software."
+        },
+        {
+          "id": "q-node-path-1787144194046-3-2",
+          "question": "When implementing Vector Databases, why is error handling vital?",
+          "options": [
+            "It reduces file size on disk",
+            "It prevents application crashes and provides helpful diagnostics to users/developers",
+            "It forces the CPU to run 2x faster",
+            "It automatically generates database tables"
+          ],
+          "correctIndex": 1,
+          "explanation": "Proper error handling ensures resilience, fault-tolerance, and graceful degradation during unexpected runtime conditions."
+        }
+      ]
+    },
+    "node-path-1787146751028-1": {
+      "nodeId": "node-path-1787146751028-1",
+      "title": "Data Science & Analytics: Core Fundamentals & Architecture Knowledge Check",
+      "questions": [
+        {
+          "id": "q-node-path-1787146751028-1-1",
+          "question": "What is a primary principle in Data Science & Analytics Syntax & Semantics?",
+          "options": [
+            "Properly isolating components and using structured interfaces",
+            "Executing all code synchronously on a single blocking thread",
+            "Hardcoding production secrets directly into client-side bundles",
+            "Disabling error logging to improve rendering performance"
+          ],
+          "correctIndex": 0,
+          "explanation": "Isolating components and defining clear API boundaries ensures maintainable, scalable software."
+        },
+        {
+          "id": "q-node-path-1787146751028-1-2",
+          "question": "When implementing Environment Setup, why is error handling vital?",
+          "options": [
+            "It reduces file size on disk",
+            "It prevents application crashes and provides helpful diagnostics to users/developers",
+            "It forces the CPU to run 2x faster",
+            "It automatically generates database tables"
+          ],
+          "correctIndex": 1,
+          "explanation": "Proper error handling ensures resilience, fault-tolerance, and graceful degradation during unexpected runtime conditions."
+        }
+      ]
+    },
+    "node-path-1787150148737-1": {
+      "nodeId": "node-path-1787150148737-1",
+      "title": "Full-Stack AI Engineer: Mental Models, Toolchains & Fundamentals Knowledge Check",
+      "questions": [
+        {
+          "id": "q-node-path-1787150148737-1-1",
+          "question": "What is a primary architectural principle in Full-Stack AI Engineer Design Principles?",
+          "options": [
+            "Properly isolating components and using structured interfaces",
+            "Executing all code synchronously on a single blocking thread",
+            "Hardcoding production secrets directly into client-side bundles",
+            "Disabling error logging to improve rendering performance"
+          ],
+          "correctIndex": 0,
+          "explanation": "Isolating components and defining clear API boundaries ensures maintainable, scalable software."
+        },
+        {
+          "id": "q-node-path-1787150148737-1-2",
+          "question": "When implementing Modular Architecture & Clean Code, why is error handling vital?",
+          "options": [
+            "It reduces file size on disk",
+            "It prevents application crashes and provides helpful diagnostics to users/developers",
+            "It forces the CPU to run 2x faster",
+            "It automatically generates database tables"
+          ],
+          "correctIndex": 1,
+          "explanation": "Proper error handling ensures resilience, fault-tolerance, and graceful degradation during unexpected runtime conditions."
+        }
+      ]
+    }
+  }
+}
