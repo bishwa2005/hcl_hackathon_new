@@ -1,187 +1,53 @@
 {
   "user": {
-    "name": "Alex Morgan",
-    "title": "Aspiring Data Science & Analytics",
-    "xp": 10750,
-    "level": 36,
-    "streakDays": 6,
-    "lastActiveDate": "2026-08-14",
+    "id": "user_1787817052660_bouc8",
+    "name": "Bishwa Ranjan Routray",
+    "email": "usera@example.com",
+    "password": "user A",
+    "title": "Aspiring Cloud Architect",
+    "targetRole": "Cloud Architect",
+    "experienceLevel": "Beginner",
+    "learningStyle": "Hands-on Projects",
+    "xp": 0,
+    "level": 1,
+    "streakDays": 1,
+    "lastActiveDate": "2026-08-27",
     "dailyGoalMinutes": 30,
-    "dailyMinutesSpent": 22,
+    "dailyMinutesSpent": 0,
+    "avatarColor": "indigo",
     "skillsRadar": [
       {
-        "skill": "Frontend",
-        "level": 75,
+        "skill": "Cloud Services (AWS/GCP)",
+        "level": 45,
         "target": 90
       },
       {
-        "skill": "Backend",
-        "level": 60,
+        "skill": "Docker & Kubernetes",
+        "level": 30,
         "target": 85
       },
       {
-        "skill": "AI / Prompting",
-        "level": 50,
+        "skill": "CI/CD Automation",
+        "level": 35,
+        "target": 85
+      },
+      {
+        "skill": "Infrastructure as Code",
+        "level": 20,
         "target": 80
       },
       {
-        "skill": "Databases",
-        "level": 65,
-        "target": 85
-      },
-      {
-        "skill": "DevOps",
-        "level": 40,
-        "target": 70
-      },
-      {
-        "skill": "Security",
-        "level": 45,
+        "skill": "Observability & SRE",
+        "level": 25,
         "target": 75
+      },
+      {
+        "skill": "Cloud Security",
+        "level": 30,
+        "target": 80
       }
     ],
-    "certificates": [
-      {
-        "id": "CERT-G6OQ-3922",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-25",
-        "score": "98%",
-        "verificationHash": "0x33pexc7onkre"
-      },
-      {
-        "id": "CERT-KXOH-3948",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-25",
-        "score": "98%",
-        "verificationHash": "0xczqx1htat6ra"
-      },
-      {
-        "id": "CERT-DN8G-8931",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-25",
-        "score": "98%",
-        "verificationHash": "0x3czxzgspgcdn"
-      },
-      {
-        "id": "CERT-M5E4-8961",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-25",
-        "score": "98%",
-        "verificationHash": "0xue87lfltvmwv"
-      },
-      {
-        "id": "CERT-AO5X-3981",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-25",
-        "score": "98%",
-        "verificationHash": "0x5y91thlxe3dm"
-      },
-      {
-        "id": "CERT-GI1M-5243",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-25",
-        "score": "98%",
-        "verificationHash": "0xdg065bphe0xb"
-      },
-      {
-        "id": "CERT-2P6G-1204",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-25",
-        "score": "98%",
-        "verificationHash": "0xoulakvcqv6et"
-      },
-      {
-        "id": "CERT-E4I7-8996",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-25",
-        "score": "98%",
-        "verificationHash": "0xicmn9iuqufeo"
-      },
-      {
-        "id": "CERT-MAIV-8350",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-25",
-        "score": "98%",
-        "verificationHash": "0x1z52u8w1jgkf"
-      },
-      {
-        "id": "CERT-OFPW-4796",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-25",
-        "score": "98%",
-        "verificationHash": "0xoajpmueexsx6"
-      },
-      {
-        "id": "CERT-VL6B-1508",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-25",
-        "score": "98%",
-        "verificationHash": "0xrad7l6zmc0qa"
-      },
-      {
-        "id": "CERT-JX63-9401",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-25",
-        "score": "98%",
-        "verificationHash": "0xt8rezicdkiwg"
-      },
-      {
-        "id": "CERT-CQTX-3515",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-25",
-        "score": "98%",
-        "verificationHash": "0xolmsp1q9wndq"
-      },
-      {
-        "id": "CERT-BP3D-6960",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-25",
-        "score": "98%",
-        "verificationHash": "0xnx5f8bxnao0i"
-      },
-      {
-        "id": "CERT-H8CA-4234",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-25",
-        "score": "98%",
-        "verificationHash": "0xuw56g78vzvfb"
-      },
-      {
-        "id": "CERT-UAJY-2322",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-25",
-        "score": "98%",
-        "verificationHash": "0x4fck3yzitbe0"
-      },
-      {
-        "id": "CERT-W2E9-9626",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-25",
-        "score": "98%",
-        "verificationHash": "0xm9h28yoss0lm"
-      },
-      {
-        "id": "CERT-A8HV-9412",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-15",
-        "score": "98%",
-        "verificationHash": "0x8vv0vbxwhrc6"
-      },
-      {
-        "id": "CERT-F30M-2743",
-        "title": "AI-Customized Path: AI & ML Specialist",
-        "issuedDate": "2026-08-15",
-        "score": "98%",
-        "verificationHash": "0xe1m2ba053tzh"
-      },
-      {
-        "id": "CERT-WDEV-8841",
-        "title": "Modern Full-Stack Engineering Fundamentals",
-        "issuedDate": "2026-08-10",
-        "score": "98%",
-        "verificationHash": "0x89f...3a9c"
-      }
-    ]
+    "certificates": []
   },
   "paths": [
     {
@@ -2365,5 +2231,293 @@
         }
       ]
     }
-  }
+  },
+  "users": [
+    {
+      "id": "user_1787817052660_bouc8",
+      "name": "Bishwa Ranjan Routray",
+      "email": "usera@example.com",
+      "password": "user A",
+      "title": "Aspiring Cloud Architect",
+      "targetRole": "Cloud Architect",
+      "experienceLevel": "Beginner",
+      "learningStyle": "Hands-on Projects",
+      "xp": 0,
+      "level": 1,
+      "streakDays": 1,
+      "lastActiveDate": "2026-08-27",
+      "dailyGoalMinutes": 30,
+      "dailyMinutesSpent": 0,
+      "avatarColor": "indigo",
+      "skillsRadar": [
+        {
+          "skill": "Cloud Services (AWS/GCP)",
+          "level": 45,
+          "target": 90
+        },
+        {
+          "skill": "Docker & Kubernetes",
+          "level": 30,
+          "target": 85
+        },
+        {
+          "skill": "CI/CD Automation",
+          "level": 35,
+          "target": 85
+        },
+        {
+          "skill": "Infrastructure as Code",
+          "level": 20,
+          "target": 80
+        },
+        {
+          "skill": "Observability & SRE",
+          "level": 25,
+          "target": 75
+        },
+        {
+          "skill": "Cloud Security",
+          "level": 30,
+          "target": 80
+        }
+      ],
+      "certificates": []
+    },
+    {
+      "id": "user_1787816891665_emlay",
+      "name": "Alexa Stone",
+      "email": "alexa_1787816891649@learncraft.ai",
+      "password": "password123",
+      "title": "Aspiring Cloud & DevOps Architect",
+      "targetRole": "Cloud & DevOps Architect",
+      "experienceLevel": "Intermediate",
+      "learningStyle": "Hands-on Projects",
+      "xp": 0,
+      "level": 1,
+      "streakDays": 1,
+      "lastActiveDate": "2026-08-27",
+      "dailyGoalMinutes": 30,
+      "dailyMinutesSpent": 0,
+      "avatarColor": "indigo",
+      "skillsRadar": [
+        {
+          "skill": "Cloud Services (AWS/GCP)",
+          "level": 45,
+          "target": 90
+        },
+        {
+          "skill": "Docker & Kubernetes",
+          "level": 30,
+          "target": 85
+        },
+        {
+          "skill": "CI/CD Automation",
+          "level": 35,
+          "target": 85
+        },
+        {
+          "skill": "Infrastructure as Code",
+          "level": 20,
+          "target": 80
+        },
+        {
+          "skill": "Observability & SRE",
+          "level": 25,
+          "target": 75
+        },
+        {
+          "skill": "Cloud Security",
+          "level": 30,
+          "target": 80
+        }
+      ],
+      "certificates": []
+    },
+    {
+      "name": "Alex Morgan",
+      "title": "Aspiring Data Science & Analytics",
+      "xp": 10750,
+      "level": 36,
+      "streakDays": 6,
+      "lastActiveDate": "2026-08-14",
+      "dailyGoalMinutes": 30,
+      "dailyMinutesSpent": 22,
+      "skillsRadar": [
+        {
+          "skill": "Frontend",
+          "level": 75,
+          "target": 90
+        },
+        {
+          "skill": "Backend",
+          "level": 60,
+          "target": 85
+        },
+        {
+          "skill": "AI / Prompting",
+          "level": 50,
+          "target": 80
+        },
+        {
+          "skill": "Databases",
+          "level": 65,
+          "target": 85
+        },
+        {
+          "skill": "DevOps",
+          "level": 40,
+          "target": 70
+        },
+        {
+          "skill": "Security",
+          "level": 45,
+          "target": 75
+        }
+      ],
+      "certificates": [
+        {
+          "id": "CERT-G6OQ-3922",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-25",
+          "score": "98%",
+          "verificationHash": "0x33pexc7onkre"
+        },
+        {
+          "id": "CERT-KXOH-3948",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-25",
+          "score": "98%",
+          "verificationHash": "0xczqx1htat6ra"
+        },
+        {
+          "id": "CERT-DN8G-8931",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-25",
+          "score": "98%",
+          "verificationHash": "0x3czxzgspgcdn"
+        },
+        {
+          "id": "CERT-M5E4-8961",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-25",
+          "score": "98%",
+          "verificationHash": "0xue87lfltvmwv"
+        },
+        {
+          "id": "CERT-AO5X-3981",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-25",
+          "score": "98%",
+          "verificationHash": "0x5y91thlxe3dm"
+        },
+        {
+          "id": "CERT-GI1M-5243",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-25",
+          "score": "98%",
+          "verificationHash": "0xdg065bphe0xb"
+        },
+        {
+          "id": "CERT-2P6G-1204",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-25",
+          "score": "98%",
+          "verificationHash": "0xoulakvcqv6et"
+        },
+        {
+          "id": "CERT-E4I7-8996",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-25",
+          "score": "98%",
+          "verificationHash": "0xicmn9iuqufeo"
+        },
+        {
+          "id": "CERT-MAIV-8350",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-25",
+          "score": "98%",
+          "verificationHash": "0x1z52u8w1jgkf"
+        },
+        {
+          "id": "CERT-OFPW-4796",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-25",
+          "score": "98%",
+          "verificationHash": "0xoajpmueexsx6"
+        },
+        {
+          "id": "CERT-VL6B-1508",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-25",
+          "score": "98%",
+          "verificationHash": "0xrad7l6zmc0qa"
+        },
+        {
+          "id": "CERT-JX63-9401",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-25",
+          "score": "98%",
+          "verificationHash": "0xt8rezicdkiwg"
+        },
+        {
+          "id": "CERT-CQTX-3515",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-25",
+          "score": "98%",
+          "verificationHash": "0xolmsp1q9wndq"
+        },
+        {
+          "id": "CERT-BP3D-6960",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-25",
+          "score": "98%",
+          "verificationHash": "0xnx5f8bxnao0i"
+        },
+        {
+          "id": "CERT-H8CA-4234",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-25",
+          "score": "98%",
+          "verificationHash": "0xuw56g78vzvfb"
+        },
+        {
+          "id": "CERT-UAJY-2322",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-25",
+          "score": "98%",
+          "verificationHash": "0x4fck3yzitbe0"
+        },
+        {
+          "id": "CERT-W2E9-9626",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-25",
+          "score": "98%",
+          "verificationHash": "0xm9h28yoss0lm"
+        },
+        {
+          "id": "CERT-A8HV-9412",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-15",
+          "score": "98%",
+          "verificationHash": "0x8vv0vbxwhrc6"
+        },
+        {
+          "id": "CERT-F30M-2743",
+          "title": "AI-Customized Path: AI & ML Specialist",
+          "issuedDate": "2026-08-15",
+          "score": "98%",
+          "verificationHash": "0xe1m2ba053tzh"
+        },
+        {
+          "id": "CERT-WDEV-8841",
+          "title": "Modern Full-Stack Engineering Fundamentals",
+          "issuedDate": "2026-08-10",
+          "score": "98%",
+          "verificationHash": "0x89f...3a9c"
+        }
+      ],
+      "id": "user_demo_alex",
+      "email": "alex@learncraft.ai"
+    }
+  ]
 }

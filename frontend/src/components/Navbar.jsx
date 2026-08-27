@@ -1,7 +1,23 @@
-import React from 'react';
-import { Compass, Sparkles, Map, Bot, Award, BarChart3, Flame, Zap, ShieldCheck } from 'lucide-react';
+import React, { useState } from 'react';
+import { 
+  Compass, 
+  Sparkles, 
+  Map, 
+  Bot, 
+  Award, 
+  BarChart3, 
+  Flame, 
+  Zap, 
+  LogOut, 
+  User, 
+  ChevronDown, 
+  Home, 
+  Users,
+  Shield
+} from 'lucide-react';
 
-export default function Navbar({ activeTab, setActiveTab, user }) {
+export default function Navbar({ activeTab, setActiveTab, user, onLogout, onOpenAuth, onGoLanding }) {
+  const [dropdownOpen, setDropdownOpen] = useState(false);
   const level = user?.level || 1;
   const xp = user?.xp || 0;
   const streak = user?.streakDays || 0;
@@ -14,6 +30,16 @@ export default function Navbar({ activeTab, setActiveTab, user }) {
     { id: 'analytics', label: 'Analytics', icon: BarChart3 },
     { id: 'certificates', label: 'Certificates', icon: Award }
   ];
+
+  const getInitials = (name) => {
+    if (!name) return 'U';
+    return name
+      .split(' ')
+      .map(part => part[0])
+      .join('')
+      .substring(0, 2)
+      .toUpperCase();
+  };
 
   return (
     <header className="sticky top-0 z-40 bg-slate-950/80 backdrop-blur-xl border-b border-slate-800/80 px-4 lg:px-8 py-3.5 transition-all shadow-lg shadow-black/20">
@@ -34,7 +60,7 @@ export default function Navbar({ activeTab, setActiveTab, user }) {
               <h1 className="text-xl font-black font-heading bg-gradient-to-r from-white via-slate-100 to-indigo-300 bg-clip-text text-transparent tracking-tight">
                 LearnCraft <span className="text-indigo-400 group-hover:text-cyan-400 transition-colors">AI</span>
               </h1>
-              <span className="badge badge-indigo text-[10px] py-0.5 font-bold tracking-wider">v1.0 PRO</span>
+              <span className="badge badge-indigo text-[10px] py-0.5 font-bold tracking-wider">PRO</span>
             </div>
             <p className="text-xs text-slate-400 hidden sm:block font-medium">Personalized Career & Skill Accelerator</p>
           </div>
@@ -65,7 +91,7 @@ export default function Navbar({ activeTab, setActiveTab, user }) {
           })}
         </nav>
 
-        {/* User Stats & Streak Widget */}
+        {/* User Stats & Profile Dropdown */}
         <div className="flex items-center gap-3">
           {/* Streak Counter */}
           <div 
@@ -86,6 +112,74 @@ export default function Navbar({ activeTab, setActiveTab, user }) {
               <span className="text-xs font-extrabold text-indigo-300 font-mono">{xp} XP</span>
             </div>
           </div>
+
+          {/* User Profile Menu */}
+          <div className="relative">
+            <button
+              onClick={() => setDropdownOpen(!dropdownOpen)}
+              className="flex items-center gap-2 p-1.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500/50 transition-all text-left"
+            >
+              <div className="h-8 w-8 rounded-lg bg-gradient-to-tr from-indigo-600 to-cyan-500 flex items-center justify-center text-white text-xs font-bold shadow-md">
+                {getInitials(user?.name)}
+              </div>
+              <div className="hidden lg:flex flex-col pr-1">
+                <span className="text-xs font-bold text-white leading-none truncate max-w-[90px]">
+                  {user?.name || 'Learner'}
+                </span>
+                <span className="text-[10px] text-slate-400 truncate max-w-[90px] leading-tight">
+                  {user?.targetRole || user?.title || 'Engineer'}
+                </span>
+              </div>
+              <ChevronDown className="h-3.5 w-3.5 text-slate-400" />
+            </button>
+
+            {/* Dropdown Menu */}
+            {dropdownOpen && (
+              <>
+                <div 
+                  className="fixed inset-0 z-30" 
+                  onClick={() => setDropdownOpen(false)}
+                />
+                <div className="absolute right-0 mt-2 w-56 bg-slate-900 border border-slate-700/80 rounded-2xl shadow-2xl shadow-black/80 py-2 z-40 animate-fade-in divide-y divide-slate-800/80">
+                  
+                  <div className="px-4 py-2.5">
+                    <div className="text-xs font-bold text-white truncate">{user?.name || 'Learner'}</div>
+                    <div className="text-[11px] text-slate-400 truncate">{user?.email || 'learner@learncraft.ai'}</div>
+                    <div className="mt-1 text-[10px] text-indigo-400 font-medium truncate">{user?.title || user?.targetRole}</div>
+                  </div>
+
+                  <div className="py-1">
+                    <button
+                      onClick={() => { setDropdownOpen(false); onGoLanding && onGoLanding(); }}
+                      className="w-full px-4 py-2 text-left text-xs text-slate-300 hover:text-white hover:bg-slate-800/70 flex items-center gap-2.5 transition-colors"
+                    >
+                      <Home className="h-3.5 w-3.5 text-slate-400" />
+                      <span>Explore Landing Page</span>
+                    </button>
+                    <button
+                      onClick={() => { setDropdownOpen(false); onOpenAuth && onOpenAuth('signup'); }}
+                      className="w-full px-4 py-2 text-left text-xs text-slate-300 hover:text-white hover:bg-slate-800/70 flex items-center gap-2.5 transition-colors"
+                    >
+                      <Users className="h-3.5 w-3.5 text-slate-400" />
+                      <span>Switch / Create User</span>
+                    </button>
+                  </div>
+
+                  <div className="py-1">
+                    <button
+                      onClick={() => { setDropdownOpen(false); onLogout && onLogout(); }}
+                      className="w-full px-4 py-2 text-left text-xs text-rose-400 hover:bg-rose-500/10 flex items-center gap-2.5 transition-colors font-semibold"
+                    >
+                      <LogOut className="h-3.5 w-3.5" />
+                      <span>Sign Out</span>
+                    </button>
+                  </div>
+
+                </div>
+              </>
+            )}
+          </div>
+
         </div>
 
       </div>

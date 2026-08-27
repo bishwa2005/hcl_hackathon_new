@@ -4,31 +4,38 @@ const store = require('../db/store');
 
 // GET user profile & stats
 router.get('/profile', (req, res) => {
-  const db = store.loadData();
-  res.json({ success: true, user: db.user });
+  const userId = req.headers['x-user-id'] || req.query.userId;
+  const user = store.getUserById(userId);
+  res.json({ success: true, user: user || store.loadData().user });
 });
 
 // PATCH update profile or skills radar & preferences
 router.patch('/profile', (req, res) => {
+  const userId = req.headers['x-user-id'] || req.body.userId;
   const { name, title, dailyGoalMinutes, skillsRadar, learningPreferences, completedCourses, targetCareer } = req.body;
-  const db = store.loadData();
+  
+  const updates = {};
+  if (name) updates.name = name;
+  if (title) updates.title = title;
+  if (dailyGoalMinutes) updates.dailyGoalMinutes = dailyGoalMinutes;
+  if (skillsRadar) updates.skillsRadar = skillsRadar;
+  if (learningPreferences) updates.learningPreferences = learningPreferences;
+  if (completedCourses) updates.completedCourses = completedCourses;
+  if (targetCareer) updates.targetCareer = targetCareer;
 
-  if (name) db.user.name = name;
-  if (title) db.user.title = title;
-  if (dailyGoalMinutes) db.user.dailyGoalMinutes = dailyGoalMinutes;
-  if (skillsRadar) db.user.skillsRadar = skillsRadar;
-  if (learningPreferences) db.user.learningPreferences = learningPreferences;
-  if (completedCourses) db.user.completedCourses = completedCourses;
-  if (targetCareer) db.user.targetCareer = targetCareer;
+  const targetUser = store.getUserById(userId);
+  const targetId = targetUser ? targetUser.id : (store.loadData().user?.id || 'user_demo_alex');
+  const updated = store.updateUser(targetId, updates);
 
-  store.saveData(db);
-  res.json({ success: true, user: db.user });
+  res.json({ success: true, user: updated });
 });
 
 // POST generate new verified certificate
 router.post('/certificate', (req, res) => {
+  const userId = req.headers['x-user-id'] || req.body.userId;
   const { pathTitle, score } = req.body;
-  const db = store.loadData();
+  const user = store.getUserById(userId);
+  const targetId = user ? user.id : (store.loadData().user?.id || 'user_demo_alex');
 
   const certId = `CERT-${Math.random().toString(36).substring(2, 6).toUpperCase()}-${Math.floor(1000 + Math.random() * 9000)}`;
   const newCert = {
@@ -39,19 +46,23 @@ router.post('/certificate', (req, res) => {
     verificationHash: `0x${Math.random().toString(36).substring(2, 10)}${Math.random().toString(36).substring(2, 6)}`
   };
 
-  db.user.certificates = db.user.certificates || [];
-  db.user.certificates.unshift(newCert);
+  const certificates = user.certificates || [];
+  certificates.unshift(newCert);
 
   // Bonus XP for earning certificate
-  db.user.xp = (db.user.xp || 0) + 500;
-  db.user.level = Math.floor(db.user.xp / 300) + 1;
+  const newXp = (user.xp || 0) + 500;
+  const newLevel = Math.floor(newXp / 300) + 1;
 
-  store.saveData(db);
+  const updatedUser = store.updateUser(targetId, {
+    certificates,
+    xp: newXp,
+    level: newLevel
+  });
 
   res.json({
     success: true,
     certificate: newCert,
-    user: db.user
+    user: updatedUser
   });
 });
 

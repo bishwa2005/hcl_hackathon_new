@@ -40,6 +40,7 @@ router.get('/:nodeId', (req, res) => {
 
 // POST evaluate quiz attempt
 router.post('/evaluate', (req, res) => {
+  const userId = req.headers['x-user-id'] || req.body.userId;
   const { nodeId, answers, pathId } = req.body;
   const db = store.loadData();
   const quiz = db.quizzes ? db.quizzes[nodeId] : null;
@@ -69,10 +70,20 @@ router.post('/evaluate', (req, res) => {
   const passed = percentage >= 70;
   let xpEarned = 0;
 
+  const user = store.getUserById(userId);
+  let updatedUser = user;
+
   if (passed) {
     xpEarned = 150 + Math.round(percentage * 0.5);
-    db.user.xp = (db.user.xp || 0) + xpEarned;
-    db.user.level = Math.floor(db.user.xp / 300) + 1;
+    const newXp = (user?.xp || 0) + xpEarned;
+    const newLevel = Math.floor(newXp / 300) + 1;
+
+    if (user) {
+      updatedUser = store.updateUser(user.id, {
+        xp: newXp,
+        level: newLevel
+      });
+    }
 
     // Update node status to completed if pathId passed
     if (pathId) {
@@ -106,7 +117,7 @@ router.post('/evaluate', (req, res) => {
     totalQuestions,
     xpEarned,
     results,
-    user: db.user
+    user: updatedUser || db.user
   });
 });
 

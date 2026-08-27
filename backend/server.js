@@ -4,6 +4,7 @@ require('dotenv').config({ path: path.join(__dirname, '..', '.env') });
 const express = require('express');
 const cors = require('cors');
 
+const authRouter = require('./routes/auth');
 const pathsRouter = require('./routes/paths');
 const tutorRouter = require('./routes/tutor');
 const quizzesRouter = require('./routes/quizzes');
@@ -32,6 +33,7 @@ app.get('/api/health', (req, res) => {
 });
 
 // API Routes
+app.use('/api/auth', authRouter);
 app.use('/api/paths', pathsRouter);
 app.use('/api/tutor', tutorRouter);
 app.use('/api/quizzes', quizzesRouter);

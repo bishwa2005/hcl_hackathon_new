@@ -1,4 +1,6 @@
 import React, { useState, useEffect } from 'react';
+import LandingPage from './components/LandingPage';
+import AuthModal from './components/AuthModal';
 import Navbar from './components/Navbar';
 import DashboardOverview from './components/DashboardOverview';
 import SkillAssessmentForm from './components/SkillAssessmentForm';
@@ -8,38 +10,100 @@ import AITutorChat from './components/AITutorChat';
 import QuizModal from './components/QuizModal';
 import AnalyticsDashboard from './components/AnalyticsDashboard';
 import CertificateView from './components/CertificateView';
-import { fetchPaths, fetchUserProfile, updateNodeStatus } from './api';
-import { Zap, Loader2 } from 'lucide-react';
+import { fetchPaths, fetchUserProfile, updateNodeStatus, demoLogin } from './api';
+import { Zap, Loader2, ArrowRight, Home } from 'lucide-react';
 
 export default function App() {
+  const [user, setUser] = useState(() => {
+    try {
+      const stored = localStorage.getItem('learncraft_user');
+      return stored ? JSON.parse(stored) : null;
+    } catch (e) {
+      return null;
+    }
+  });
+
+  const [viewMode, setViewMode] = useState(() => {
+    const stored = localStorage.getItem('learncraft_user');
+    return stored ? 'app' : 'landing';
+  });
+
   const [activeTab, setActiveTab] = useState('dashboard');
-  const [user, setUser] = useState(null);
   const [paths, setPaths] = useState([]);
   const [activePath, setActivePath] = useState(null);
   const [activeNodeModal, setActiveNodeModal] = useState(null);
   const [activeQuizNode, setActiveQuizNode] = useState(null);
   const [tutorContextNode, setTutorContextNode] = useState(null);
-  const [isLoading, setIsLoading] = useState(true);
+  const [isLoading, setIsLoading] = useState(false);
+
+  // Auth Modal State
+  const [authModalOpen, setAuthModalOpen] = useState(false);
+  const [authModalMode, setAuthModalMode] = useState('signin');
 
   useEffect(() => {
-    loadInitialData();
-  }, []);
+    if (user) {
+      loadUserData(user.id);
+    }
+  }, [user?.id]);
 
-  const loadInitialData = async () => {
+  const loadUserData = async (userId) => {
     setIsLoading(true);
     try {
       const [userRes, pathsRes] = await Promise.all([
-        fetchUserProfile(),
-        fetchPaths()
+        fetchUserProfile(userId),
+        fetchPaths(userId)
       ]);
 
-      if (userRes.success) setUser(userRes.user);
+      if (userRes.success && userRes.user) {
+        setUser(userRes.user);
+        localStorage.setItem('learncraft_user', JSON.stringify(userRes.user));
+      }
+      
       if (pathsRes.success && pathsRes.paths) {
         setPaths(pathsRes.paths);
-        setActivePath(pathsRes.paths[0]);
+        if (pathsRes.paths.length > 0) {
+          setActivePath(pathsRes.paths[0]);
+        } else {
+          setActivePath(null);
+        }
       }
     } catch (err) {
-      console.error("Error loading application data:", err);
+      console.error("Error loading user data:", err);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  const handleAuthSuccess = (authenticatedUser) => {
+    setUser(authenticatedUser);
+    localStorage.setItem('learncraft_user', JSON.stringify(authenticatedUser));
+    setViewMode('app');
+    setActiveTab('dashboard');
+    loadUserData(authenticatedUser.id);
+  };
+
+  const handleLogout = () => {
+    setUser(null);
+    localStorage.removeItem('learncraft_user');
+    setPaths([]);
+    setActivePath(null);
+    setViewMode('landing');
+  };
+
+  const handleOpenAuth = (mode = 'signin') => {
+    setAuthModalMode(mode);
+    setAuthModalOpen(true);
+  };
+
+  const handleDemoLogin = async () => {
+    try {
+      setIsLoading(true);
+      const res = await demoLogin();
+      if (res.success && res.user) {
+        handleAuthSuccess(res.user);
+      }
+    } catch (err) {
+      console.error("Demo login error:", err);
     } finally {
       setIsLoading(false);
     }
@@ -49,7 +113,10 @@ export default function App() {
     try {
       const res = await updateNodeStatus(pathId, nodeId, newStatus);
       if (res.success) {
-        setUser(res.user);
+        if (res.user) {
+          setUser(res.user);
+          localStorage.setItem('learncraft_user', JSON.stringify(res.user));
+        }
         setPaths(prev => prev.map(p => p.id === pathId ? res.path : p));
         if (activePath?.id === pathId) setActivePath(res.path);
         if (activeNodeModal?.id === nodeId) setActiveNodeModal(res.node);
@@ -69,7 +136,41 @@ export default function App() {
     setActivePath(adaptedPath);
   };
 
-  if (isLoading) {
+  // If on Landing Page mode
+  if (viewMode === 'landing') {
+    return (
+      <>
+        {/* If user is logged in but browsing landing page, show return to workspace banner */}
+        {user && (
+          <div className="bg-indigo-600 text-white px-4 py-2 text-xs font-semibold flex items-center justify-between shadow-md">
+            <span>Logged in as <strong>{user.name}</strong> ({user.title})</span>
+            <button
+              onClick={() => setViewMode('app')}
+              className="bg-slate-950/40 hover:bg-slate-950/70 px-3 py-1 rounded-lg flex items-center gap-1.5 transition-all text-xs"
+            >
+              <span>Back to Dashboard</span>
+              <ArrowRight className="h-3.5 w-3.5" />
+            </button>
+          </div>
+        )}
+
+        <LandingPage
+          onOpenAuth={handleOpenAuth}
+          onDemoLogin={handleDemoLogin}
+        />
+
+        <AuthModal
+          isOpen={authModalOpen}
+          onClose={() => setAuthModalOpen(false)}
+          initialMode={authModalMode}
+          onAuthSuccess={handleAuthSuccess}
+        />
+      </>
+    );
+  }
+
+  // Loading Screen for app mode
+  if (isLoading && !user) {
     return (
       <div className="min-h-screen bg-slate-950 text-white flex flex-col items-center justify-center space-y-5 p-4">
         <div className="relative">
@@ -94,10 +195,42 @@ export default function App() {
     <div className="min-h-screen flex flex-col bg-slate-950 text-slate-100 selection:bg-indigo-500 selection:text-white">
       
       {/* Navigation Header */}
-      <Navbar activeTab={activeTab} setActiveTab={setActiveTab} user={user} />
+      <Navbar 
+        activeTab={activeTab} 
+        setActiveTab={setActiveTab} 
+        user={user}
+        onLogout={handleLogout}
+        onOpenAuth={handleOpenAuth}
+        onGoLanding={() => setViewMode('landing')}
+      />
 
       {/* Main Content Body */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+        
+        {/* Welcome prompt for brand new user with no paths yet */}
+        {paths.length === 0 && !isLoading && activeTab === 'dashboard' && (
+          <div className="mb-8 p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-indigo-950/80 via-slate-900 to-slate-900 border border-indigo-500/40 shadow-2xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 animate-fade-in">
+            <div className="space-y-2 max-w-2xl">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/20 border border-indigo-500/30 text-indigo-300 text-xs font-semibold">
+                <span>Welcome, {user?.name || 'Learner'}! 🎉</span>
+              </div>
+              <h2 className="text-xl sm:text-2xl font-bold text-white font-heading">
+                Ready to architect your personalized career roadmap?
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                You're enrolled for <strong>{user?.targetRole || user?.title}</strong>. Launch the AI Generator or conversational intake to synthesize your first milestone graph.
+              </p>
+            </div>
+            <button
+              onClick={() => setActiveTab('generator')}
+              className="btn-primary whitespace-nowrap px-5 py-3 rounded-xl text-sm font-bold flex items-center gap-2 shadow-lg shadow-indigo-600/30"
+            >
+              <span>Generate First AI Roadmap</span>
+              <ArrowRight className="h-4 w-4" />
+            </button>
+          </div>
+        )}
+
         {activeTab === 'dashboard' && (
           <DashboardOverview
             user={user}
@@ -138,7 +271,10 @@ export default function App() {
           <CertificateView
             user={user}
             activePath={activePath}
-            onCertificateCreated={(updatedUser) => setUser(updatedUser)}
+            onCertificateCreated={(updatedUser) => {
+              setUser(updatedUser);
+              localStorage.setItem('learncraft_user', JSON.stringify(updatedUser));
+            }}
           />
         )}
       </main>
@@ -153,6 +289,12 @@ export default function App() {
             <span>Next-Gen Career & Skill Accelerator</span>
           </div>
           <div className="flex items-center gap-3 text-slate-400 text-[11px] font-mono">
+            <button
+              onClick={() => setViewMode('landing')}
+              className="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-400 hover:text-white transition-colors"
+            >
+              Landing Page
+            </button>
             <span className="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-indigo-300">React 18 + Vite</span>
             <span className="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-cyan-300">Tailwind CSS v3</span>
             <span className="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-emerald-300">Gemini AI</span>
@@ -180,10 +322,19 @@ export default function App() {
           onClose={() => setActiveQuizNode(null)}
           onQuizPassed={(updatedUser) => {
             setUser(updatedUser);
-            loadInitialData(); // reload path progress
+            localStorage.setItem('learncraft_user', JSON.stringify(updatedUser));
+            loadUserData(updatedUser.id);
           }}
         />
       )}
+
+      {/* Auth Modal */}
+      <AuthModal
+        isOpen={authModalOpen}
+        onClose={() => setAuthModalOpen(false)}
+        initialMode={authModalMode}
+        onAuthSuccess={handleAuthSuccess}
+      />
 
     </div>
   );

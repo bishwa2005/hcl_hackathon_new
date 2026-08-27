@@ -5,8 +5,9 @@ const aiService = require('../services/aiService');
 
 // GET all learning paths
 router.get('/', (req, res) => {
-  const db = store.loadData();
-  res.json({ success: true, paths: db.paths });
+  const userId = req.headers['x-user-id'] || req.query.userId;
+  const paths = store.getUserPaths(userId);
+  res.json({ success: true, paths });
 });
 
 // GET single learning path by ID
@@ -22,6 +23,7 @@ router.get('/:id', (req, res) => {
 // POST generate new AI path
 router.post('/generate', async (req, res) => {
   try {
+    const userId = req.headers['x-user-id'] || req.body.userId;
     const { targetRole, currentLevel, weeklyHours, focusArea, currentSkills, learningStyle, priorCourses } = req.body;
     
     if (!targetRole) {
@@ -38,17 +40,25 @@ router.post('/generate', async (req, res) => {
       priorCourses: priorCourses || []
     });
 
+    const user = store.getUserById(userId);
+    const targetUserId = user ? user.id : 'user_demo_alex';
+    newPath.userId = targetUserId;
+
     const db = store.loadData();
     db.paths.unshift(newPath); // prepend new path
     
     // Update user's title if not already set
-    if (db.user) {
-      db.user.title = `Aspiring ${targetRole}`;
+    let updatedUser = user;
+    if (user) {
+      updatedUser = store.updateUser(targetUserId, {
+        title: `Aspiring ${targetRole}`,
+        targetRole: targetRole
+      });
     }
     
     store.saveData(db);
 
-    res.json({ success: true, path: newPath, user: db.user });
+    res.json({ success: true, path: newPath, user: updatedUser || db.user });
   } catch (err) {
     console.error("Error generating path:", err);
     res.status(500).json({ success: false, message: 'Failed to generate learning path' });
@@ -124,6 +134,7 @@ router.get('/:id/nodes/:nodeId/why', async (req, res) => {
 
 // PATCH update node status (e.g. mark completed/in-progress)
 router.patch('/:id/nodes/:nodeId', (req, res) => {
+  const userId = req.headers['x-user-id'] || req.body.userId;
   const { status } = req.body;
   const db = store.loadData();
   const pathItem = db.paths.find(p => p.id === req.params.id);
@@ -144,11 +155,21 @@ router.patch('/:id/nodes/:nodeId', (req, res) => {
   const completedCount = pathItem.nodes.filter(n => n.status === 'completed').length;
   pathItem.progressPercentage = Math.round((completedCount / pathItem.nodes.length) * 100);
 
+  const user = store.getUserById(userId || pathItem.userId);
+  let updatedUser = user;
+
   // If node completed and previously wasn't, award XP
   if (status === 'completed' && prevStatus !== 'completed') {
     const reward = node.xpReward || 150;
-    db.user.xp = (db.user.xp || 0) + reward;
-    db.user.level = Math.floor(db.user.xp / 300) + 1;
+    const newXp = (user?.xp || 0) + reward;
+    const newLevel = Math.floor(newXp / 300) + 1;
+    
+    if (user) {
+      updatedUser = store.updateUser(user.id, {
+        xp: newXp,
+        level: newLevel
+      });
+    }
     
     // Unlock next locked node automatically
     const currIndex = pathItem.nodes.findIndex(n => n.id === req.params.nodeId);
@@ -165,7 +186,7 @@ router.patch('/:id/nodes/:nodeId', (req, res) => {
     success: true,
     path: pathItem,
     node: node,
-    user: db.user
+    user: updatedUser || db.user
   });
 });
 
