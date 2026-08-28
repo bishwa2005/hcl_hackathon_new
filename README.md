@@ -356,11 +356,3 @@ The repository includes a ready-to-deploy `vercel.json` and serverless bridge `a
 3. Set Environment Variable in Vercel Project Settings:
    - `GEMINI_API_KEY`: *(Optional)* Your Google Gemini API Key.
 4. Click **Deploy**. Vercel will automatically build the React Vite frontend and route `/api/*` requests to the Express serverless function.
-
----
-
-## 👥 Team & License
-
-Developed for the **HCL AI Hackathon 2026** by team **LearnCraft AI**.
-
-Licensed under the [MIT License](LICENSE).
